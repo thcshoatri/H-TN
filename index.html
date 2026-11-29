@@ -1,100 +1,1267 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HĐTN 7 – Chủ đề 3: Trách nhiệm với bản thân</title>
+<title>HĐTN-HN 7 – Chủ đề 3. Trách nhiệm với bản thân</title>
 <style>
-:root{--navy:#12344c;--navy2:#1c4966;--orange:#f29a3f;--orange2:#dc781f;--cream:#f8f5ee;--paper:#fff;--ink:#202b35;--muted:#546574;--line:#d9e1e7;--green:#18784c;--red:#a93434;--scale:1;--side:clamp(270px,22vw,430px)}
-*{box-sizing:border-box}html{font-size:calc(clamp(19px,1.05vw + 7px,30px)*var(--scale));scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,"Segoe UI",sans-serif;line-height:1.55}button,input,textarea{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--navy);color:#eef5fa;display:flex;flex-direction:column}.brand{padding:1rem 1.05rem .8rem;border-bottom:1px solid #ffffff2b}.pill{display:inline-block;background:var(--orange);color:#172e40;font-weight:800;border-radius:999px;padding:.14rem .65rem;font-size:.78rem}.brand h1{font-size:1.08rem;line-height:1.3;margin:.48rem 0 .18rem;color:#fff}.brand p{margin:0;color:#c5d6e2;font-size:.8rem}.progress{padding:.75rem 1.05rem;border-bottom:1px solid #ffffff2b}.progressline{display:flex;justify-content:space-between;gap:.5rem;color:#d7e3ea;font-size:.75rem;margin-bottom:.35rem}.bar{height:.5rem;background:#ffffff30;border-radius:999px;overflow:hidden}.bar i{display:block;width:0;height:100%;background:var(--orange);transition:width .25s}.toc{padding:.5rem .65rem 1rem;flex:1}.group{margin:.65rem .4rem .28rem;color:#ffc078;font-size:.68rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase}.item{display:flex;align-items:center;text-align:left;width:100%;gap:.55rem;background:transparent;color:#edf4f8;border:0;border-radius:.55rem;padding:.48rem .55rem;margin:.1rem 0;line-height:1.25}.item:hover{background:#ffffff1b}.item.active{background:#ffffff24;box-shadow:inset 4px 0 var(--orange);font-weight:800}.num{display:grid;place-items:center;flex:0 0 1.55rem;width:1.55rem;height:1.55rem;border-radius:50%;background:#ffffff20;color:#ffbd70;font-size:.72rem;font-weight:800}.item.done .num{background:var(--orange);color:#24384a}.done-mark{margin-left:auto;color:#9de0b4;visibility:hidden}.item.done .done-mark{visibility:visible}.sidefoot{padding:.75rem 1rem;border-top:1px solid #ffffff2b;color:#bcd0dc;font-size:.68rem}.sidefoot button{margin:.35rem .3rem 0 0;padding:.25rem .55rem;background:transparent;color:#fff;border:1px solid #ffffff55;border-radius:.4rem;font-size:.7rem}.main{min-width:0;display:flex;flex-direction:column;min-height:100vh}.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:3px solid var(--orange);display:flex;align-items:center;gap:.65rem;padding:.45rem 1rem}.menu{display:none;background:var(--navy);color:#fff;border:0;border-radius:.4rem;padding:.35rem .6rem}.crumb{font-size:.72rem;color:var(--muted)}.titlebar{min-width:0;flex:1}.ptitle{font-size:.92rem;font-weight:800;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tools{display:flex;gap:.3rem}.tools button{border:1px solid var(--line);background:#fff;border-radius:.4rem;padding:.25rem .55rem;color:var(--navy);font-weight:800;font-size:.75rem}.content{width:100%;max-width:1500px;margin:0 auto;padding:1rem clamp(.8rem,2.8vw,2.5rem) 1.5rem;flex:1}.page{display:none;animation:appear .18s ease}.page.show{display:block}@keyframes appear{from{opacity:.45;transform:translateY(4px)}to{opacity:1;transform:none}}h2{font-size:1.5rem;color:var(--navy);line-height:1.22;margin:.1rem 0 .35rem}h3{font-size:1.08rem;color:var(--navy2);margin:1rem 0 .35rem}.lead{color:var(--muted);margin:.2rem 0 .8rem}.tag{font-size:.62rem;letter-spacing:.06em;font-weight:900;color:var(--orange2);display:block;margin-bottom:.28rem}.card{background:var(--paper);border:1px solid var(--line);border-radius:.75rem;padding:.8rem 1rem;margin:.7rem 0;box-shadow:0 2px 8px #12344c0b}.card.orange{border-left:.32rem solid var(--orange)}.card.blue{background:#eef5fb;border-color:#c8d9e7}.card.green{background:#eff8f1;border-color:#c6e2cf}.scenario{background:#fffaf0;border:2px dashed #e8ba7b;border-radius:.7rem;padding:.75rem 1rem;margin:.6rem 0}.q{font-weight:800;color:var(--navy2)}.grid{display:grid;gap:.7rem}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.6rem}.step{background:#fff;border:1px solid var(--line);border-radius:.7rem;padding:.7rem}.step b{color:var(--orange2)}.btn{border:0;border-radius:.5rem;background:var(--orange);color:#1a2f40;font-weight:800;padding:.43rem .8rem;margin:.2rem .25rem .2rem 0}.btn:hover{background:#ffb661}.btn.dark{background:var(--navy);color:#fff}.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--navy)}.hintbtn{background:#fff;color:#92500d;border:2px dashed var(--orange);border-radius:.5rem;font-weight:800;padding:.38rem .75rem;margin:.3rem 0}.hintbtn[aria-expanded="true"]{background:var(--orange);color:#1a2f40;border-style:solid}.hint{padding:.65rem .85rem;background:#fff3de;border-left:4px solid var(--orange);border-radius:.45rem;margin:.35rem 0}.hint[hidden]{display:none}textarea,input[type=text]{width:100%;border:1px solid #aebdca;border-radius:.5rem;background:white;padding:.5rem .65rem}textarea{min-height:3.2em;resize:vertical}label{display:block;font-weight:700;color:var(--navy2);margin:.4rem 0 .2rem}.feedback{min-height:1.4em;margin-top:.3rem;font-weight:700}.ok{color:var(--green)}.no{color:var(--red)}.opts{display:grid;gap:.35rem;margin:.35rem 0}.opt{background:#fff;border:2px solid var(--line);border-radius:.5rem;padding:.4rem .65rem;text-align:left}.opt:hover{border-color:var(--orange)}.opt.correct{border-color:var(--green);background:#eff8f1}.opt.incorrect{border-color:#d79090;background:#fff2f2}.tablewrap{overflow-x:auto}.tbl{width:100%;border-collapse:collapse;min-width:720px;background:white}.tbl th,.tbl td{border:1px solid var(--line);padding:.4rem;vertical-align:top}.tbl th{background:var(--navy);color:white;text-align:left;font-size:.8rem}.tbl input{min-width:100px}.note{font-size:.74rem;color:var(--muted);background:#f2f5f7;border-radius:.45rem;padding:.45rem .65rem}.pager{position:sticky;bottom:0;z-index:8;background:#fff;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.45rem clamp(.8rem,2.8vw,2.5rem)}.pager button{background:var(--navy);color:#fff;border:0;border-radius:.5rem;padding:.42rem .8rem;font-weight:800}.pager .next{background:var(--orange);color:#1a2f40}.pager button:disabled{opacity:.4;cursor:not-allowed}.pos{font-size:.72rem;color:var(--muted);font-weight:700;text-align:center}.overlay{display:none}
-@media(max-width:900px){.app{display:block}.sidebar{position:fixed;z-index:30;left:0;top:0;bottom:0;width:min(86vw,360px);height:100dvh;transform:translateX(-102%);transition:transform .2s}.nav-open .sidebar{transform:none;box-shadow:4px 0 24px #0005}.overlay{position:fixed;inset:0;background:#10243577;z-index:25}.nav-open .overlay{display:block}.menu{display:block}.top{padding:.4rem .55rem}.crumb{display:none}.content{padding:.8rem .65rem 1rem}.g2,.g3{grid-template-columns:1fr}.ptitle{font-size:.78rem}.tools button{padding:.25rem .4rem}.pager{padding:.4rem .55rem}.pager button{padding:.4rem .55rem}.pos{max-width:35vw}.tbl{min-width:650px}}
-@media(min-width:1500px){.content{max-width:1750px}.card,.scenario{padding:1rem 1.2rem}}
-@media print{.sidebar,.top,.pager,.hintbtn,.btn,.no-print{display:none!important}.app{display:block}.page{display:none!important}.page.show{display:block!important}.content{max-width:none;padding:0}}
+:root{
+  --navy:#123456; --navy2:#1b4470; --navy3:#255a91;
+  --green:#2e8b57; --green-d:#1f6b42; --green-l:#e7f5ec;
+  --orange:#f28c28; --orange-d:#cf6b0e; --orange-l:#fff1e2;
+  --bg:#f6f8fb; --card:#fff; --text:#17222e; --muted:#4f5b68; --line:#d9e1eb;
+  --red:#b83227; --red-l:#fdecea; --blue-l:#e9f1fb; --yellow-l:#fff8d9; --pink-l:#fdeef3;
+  --scale:1;
+  --side-w:clamp(310px, 25vw, 560px);
+}
+*{box-sizing:border-box}
+html{font-size:calc(clamp(24px, 0.4vw + 18px, 30px) * var(--scale))}
+body{margin:0;font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--text);background:var(--bg);line-height:1.5}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.app{display:grid;grid-template-columns:var(--side-w) 1fr;min-height:100vh}
+
+/* Sidebar */
+.sidebar{background:var(--navy);color:#eef3f9;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;font-size:max(20px, .84rem)}
+.brand{padding:1rem 1rem .8rem;border-bottom:1px solid rgba(255,255,255,.14)}
+.brand .subj{display:inline-block;background:var(--orange);color:#fff;font-weight:700;border-radius:999px;padding:.1rem .7rem;font-size:max(20px,.8em)}
+.brand h1{font-size:1.2em;margin:.45rem 0 .1rem;line-height:1.25;color:#fff}
+.brand .meta{color:#bcd0e6}
+.progress{padding:.7rem 1rem;border-bottom:1px solid rgba(255,255,255,.14)}
+.progress .row{display:flex;justify-content:space-between;color:#d4e0ee;margin-bottom:.3rem}
+.bar{height:.7rem;background:rgba(255,255,255,.16);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--orange);transition:width .3s}
+nav.toc{padding:.4rem .5rem 1rem;flex:1}
+.toc .group{margin:.8rem .5rem .25rem;text-transform:uppercase;letter-spacing:.05em;color:#ffc27d;font-weight:800;line-height:1.3}
+.toc .group small{display:block;text-transform:none;letter-spacing:0;color:#bcd0e6;font-weight:600}
+.toc button.item{display:flex;align-items:center;gap:.55rem;width:100%;text-align:left;background:transparent;border:0;color:#eef3f9;padding:.5rem .55rem;border-radius:.55rem;margin:.1rem 0;line-height:1.25}
+.toc button.item:hover{background:var(--navy3)}
+.toc button.item.active{background:var(--orange);color:#fff;font-weight:700}
+.toc .num{flex:0 0 2rem;height:2rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.15);font-weight:800}
+.toc .item.active .num{background:#fff;color:var(--orange-d)}
+.toc .mark{margin-left:auto;color:#7fe0a5;font-weight:800;visibility:hidden}
+.toc .item.done .mark{visibility:visible}
+.toc .item.active .mark{color:#fff}
+.side-foot{padding:.7rem 1rem 1rem;border-top:1px solid rgba(255,255,255,.14);color:#c5d4e5;font-size:max(20px,.8em)}
+.side-foot button{background:transparent;border:1px solid rgba(255,255,255,.4);color:#eef3f9;border-radius:.45rem;padding:.25rem .6rem;margin:.35rem .3rem 0 0}
+.side-foot button:hover{background:var(--navy3)}
+
+/* Main */
+.main{display:flex;flex-direction:column;min-width:0}
+.topbar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:4px solid var(--orange);display:flex;align-items:center;gap:.8rem;padding:.5rem 1.2rem}
+.menu-btn{display:none;background:var(--navy);color:#fff;border:0;border-radius:.5rem;padding:.35rem .8rem;font-weight:700}
+.tb-title{min-width:0;flex:1}
+.crumb{font-size:.8rem;color:var(--muted)}
+.ptitle{font-weight:800;color:var(--navy)}
+.tools{display:flex;gap:.4rem;flex:0 0 auto}
+.tools button{border:2px solid var(--line);background:#fff;border-radius:.5rem;padding:.2rem .65rem;font-weight:800;color:var(--navy)}
+.tools button:hover{border-color:var(--orange);color:var(--orange-d)}
+.content{flex:1;padding:1.3rem clamp(1rem,3vw,3.2rem) 2rem;width:100%;max-width:96rem;margin:0 auto}
+.page{display:none;animation:fade .2s ease}
+.page.show{display:block}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.page h2{font-size:1.42rem;color:var(--navy);margin:.1rem 0 .4rem;line-height:1.25;outline:none}
+.page h2.topic{font-size:1.9rem;color:var(--red)}
+.tiet-tag{display:inline-block;background:var(--navy);color:#fff;border-radius:.5rem;padding:.1rem .6rem;font-size:.8rem;font-weight:800;margin-right:.4rem;vertical-align:middle}
+.src{color:var(--muted);font-size:.85rem;margin:.1rem 0 .6rem}
+.goal{background:var(--green-l);border:2px solid #b5dfc5;border-radius:1rem;padding:.6rem 1rem;margin:.6rem 0 1rem}
+.goal b{color:var(--green-d)}
+.block{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1rem 1.2rem;margin:1rem 0;box-shadow:0 2px 8px rgba(18,52,86,.05)}
+.block > .bh{display:flex;align-items:center;gap:.5rem;font-weight:800;color:var(--navy2);font-size:1.08rem;margin-bottom:.5rem}
+.block > .bh .n{background:var(--orange);color:#fff;border-radius:.45rem;padding:0 .5rem;font-size:.85rem}
+.block.remember{background:var(--yellow-l);border-color:#efd77d}
+.block.assess{background:var(--blue-l);border-color:#bed3ee}
+.task{font-weight:700;color:var(--navy2);margin:.6rem 0 .3rem}
+.lbl-src{display:inline-block;font-size:.75rem;font-weight:700;border-radius:999px;padding:.05rem .6rem;margin-left:.3rem;vertical-align:middle}
+.lbl-src.sgk{background:#e2eefc;color:#1b4f8a}
+.lbl-src.vd{background:#fde7d2;color:#9a4c05}
+.grid{display:grid;gap:.9rem}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(12rem,1fr))}
+.mini{background:#fff;border:2px solid var(--line);border-radius:.9rem;padding:.7rem .9rem}
+.mini .ico{font-size:1.6rem}
+.mini b{color:var(--navy2)}
+ul.clean{padding-left:1.1em;margin:.2rem 0}
+ul.clean li{margin:.2rem 0}
+.situ{background:#fff7f9;border:2px solid #f3b7c7;border-radius:1rem;padding:.7rem 1rem;margin:.6rem 0}
+.situ .st{display:inline-block;background:#e98aa3;color:#fff;font-weight:800;border-radius:.4rem;padding:0 .6rem;margin-bottom:.3rem}
+.bubble{display:inline-block;background:#fff;border:2px solid var(--navy3);border-radius:1.2rem;padding:.4rem 1rem;font-weight:700;color:var(--navy2)}
+.btn{background:var(--orange);color:#fff;border:0;border-radius:.6rem;padding:.45rem 1.1rem;font-weight:800;margin:.3rem .3rem .3rem 0}
+.btn:hover{background:var(--orange-d)}
+.btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn.ghost:hover{background:var(--blue-l)}
+.hint-btn{background:#fff;color:var(--orange-d);border:2px dashed var(--orange);border-radius:.6rem;padding:.35rem 1rem;font-weight:800;margin:.4rem 0}
+.hint-btn[aria-expanded="true"]{background:var(--orange);color:#fff;border-style:solid}
+.hint{background:var(--orange-l);border-left:.4rem solid var(--orange);border-radius:.6rem;padding:.7rem 1rem;margin:.3rem 0 .7rem}
+.hint[hidden]{display:none}
+textarea,input[type=text],select{width:100%;border:2px solid var(--line);border-radius:.6rem;padding:.4rem .6rem;background:#fff}
+textarea{min-height:3.2em;resize:vertical}
+textarea:focus,input:focus,select:focus{outline:none;border-color:var(--orange)}
+label.lbl{display:block;font-weight:700;margin:.5rem 0 .2rem;color:var(--navy2)}
+.chip{display:inline-flex;align-items:center;background:#fff;border:2px solid var(--line);border-radius:999px;padding:.3rem .9rem;margin:.2rem;font-weight:600}
+.chip[aria-pressed="true"]{border-color:var(--green);background:var(--green-l);color:var(--green-d)}
+.fb{margin-top:.4rem;padding:.45rem .8rem;border-radius:.55rem;font-weight:600}
+.fb:empty{display:none}
+.fb.ok{background:var(--green-l);color:var(--green-d)}
+.fb.soft{background:#fff4e0;color:#8a4b00}
+.fb.info{background:var(--blue-l);color:var(--navy2)}
+.row-item{border-bottom:1px solid var(--line);padding:.55rem 0}
+.row-item:last-child{border-bottom:0}
+.choices{display:flex;flex-wrap:wrap;gap:.4rem;margin:.35rem 0}
+.choice{border:2px solid var(--line);background:#fff;border-radius:.6rem;padding:.35rem .9rem;font-weight:700}
+.choice:hover{border-color:var(--navy3)}
+.choice.sel{border-color:var(--navy);background:var(--blue-l)}
+.choice.good{border-color:var(--green);background:var(--green-l);color:var(--green-d)}
+.choice.warn{border-color:#e0a040;background:#fff4e0;color:#8a4b00}
+.q{border:1px solid var(--line);background:#fff;border-radius:1rem;padding:.8rem 1rem;margin:.7rem 0}
+.q .qt{font-weight:700;margin-bottom:.35rem}
+.q .opts{display:grid;gap:.35rem}
+.q .opt{text-align:left;border:2px solid var(--line);background:#fff;border-radius:.6rem;padding:.4rem .8rem}
+.q .opt:hover:not(:disabled){border-color:var(--navy3)}
+.q .opt.good{border-color:var(--green);background:var(--green-l)}
+.q .opt.warn{border-color:#e0a040;background:#fff4e0}
+.q .opt:disabled{cursor:default;color:inherit}
+.score{font-weight:800;color:var(--navy);font-size:1.05rem}
+table.tbl{width:100%;border-collapse:collapse;background:#fff}
+.tbl th,.tbl td{border:1px solid var(--line);padding:.45rem .55rem;vertical-align:top;text-align:left}
+.tbl th{background:#f6e3b4;color:#4a3500}
+.tbl td.c{text-align:center}
+.tbl input[type=radio],.tbl input[type=checkbox]{width:1.2em;height:1.2em;accent-color:var(--green)}
+.table-wrap{overflow-x:auto}
+.order-pool,.order-seq{display:flex;flex-direction:column;gap:.35rem;min-height:3rem;padding:.5rem;border:2px dashed var(--line);border-radius:.8rem;background:#fff}
+.order-btn{text-align:left;background:#fff;border:2px solid var(--navy3);color:var(--navy);border-radius:.6rem;padding:.35rem .8rem;font-weight:600}
+.order-seq .order-btn{border-color:var(--green);background:var(--green-l)}
+.order-seq .order-btn b{color:var(--green-d);margin-right:.4rem}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.7rem}
+.map button{text-align:left;background:#fff;border:2px solid var(--line);border-radius:.9rem;padding:.6rem .8rem;line-height:1.3}
+.map button:hover{border-color:var(--orange)}
+.map .mt{font-weight:800;color:var(--orange-d)}
+.map .ms{font-size:.85rem;color:var(--muted)}
+.map button.done{border-color:var(--green);background:var(--green-l)}
+.complete-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;background:#fff;border:2px solid var(--green);border-radius:1rem;padding:.7rem 1rem;margin:1.2rem 0 .5rem}
+.complete-btn{background:var(--green);color:#fff;border:0;border-radius:.6rem;padding:.5rem 1.2rem;font-weight:800}
+.complete-btn.on{background:#fff;color:var(--green-d);border:2px solid var(--green)}
+.store-note{font-size:.82rem;color:#5e4a0c;background:var(--yellow-l);border:1px solid #efd77d;border-radius:.6rem;padding:.4rem .8rem;margin:.6rem 0}
+.safety{background:var(--pink-l);border:2px solid #f0b4c4;border-radius:1rem;padding:.7rem 1rem;margin:.7rem 0}
+.pager{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.5rem clamp(1rem,3vw,3.2rem);z-index:15}
+.pager button{background:var(--navy);color:#fff;border:0;border-radius:.6rem;padding:.45rem 1.2rem;font-weight:800}
+.pager button.next{background:var(--orange)}
+.pager button:disabled{opacity:.35;cursor:not-allowed}
+.pager .pos{color:var(--muted);font-weight:700;text-align:center}
+.overlay{display:none}
+
+@media (max-width: 900px){
+  html{font-size:calc(17px * var(--scale))}
+  .app{grid-template-columns:1fr}
+  .sidebar{position:fixed;left:0;top:0;bottom:0;width:min(86vw,23rem);z-index:50;transform:translateX(-105%);transition:transform .25s;font-size:17px}
+  body.nav-open .sidebar{transform:none;box-shadow:4px 0 24px rgba(0,0,0,.3)}
+  .overlay{position:fixed;inset:0;background:rgba(10,20,35,.45);z-index:40}
+  body.nav-open .overlay{display:block}
+  .menu-btn{display:inline-block;white-space:nowrap;flex:0 0 auto}
+  .fs-lbl{display:none}
+  .topbar{padding:.45rem .7rem}
+  .crumb{display:none}
+  .ptitle{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.95rem}
+  .g2,.g3{grid-template-columns:1fr}
+  .content{padding:.9rem .8rem 1.5rem}
+  .page h2{font-size:1.35rem}
+  .page h2.topic{font-size:1.6rem}
+  .pager button{padding:.45rem .7rem}
+  .pager .pos{font-size:.85rem}
+  .tbl.stack thead{display:none}
+  .tbl.stack,.tbl.stack tbody,.tbl.stack tr,.tbl.stack td{display:block;width:100%}
+  .tbl.stack tr{border:1px solid var(--line);border-radius:.8rem;margin:.6rem 0;overflow:hidden;background:#fff}
+  .tbl.stack td{border:0;border-bottom:1px solid var(--line)}
+  .tbl.stack td[data-label]::before{content:attr(data-label);display:block;font-weight:700;color:var(--navy2);font-size:.85rem;margin-bottom:.15rem}
+  .tbl.stack td.c{text-align:left}
+  .tbl.stack td.c::before{display:inline!important;margin-right:.5rem}
+  .tbl.stack td.head{background:var(--navy);color:#fff;font-weight:700}
+}
+@media print{
+  .sidebar,.topbar,.pager,.hint-btn,.btn,.complete-bar,.no-print{display:none!important}
+  .app{display:block}
+}
 </style>
 </head>
 <body>
 <div class="app">
-<aside class="sidebar" id="sidebar">
-  <div class="brand"><span class="pill">HĐTN 7 · KẾT NỐI TRI THỨC</span><h1>Chủ đề 3. Trách nhiệm với bản thân</h1><p>9 tiết · Học theo tình huống và trải nghiệm</p></div>
-  <div class="progress"><div class="progressline"><span>Tiến độ hoàn thành</span><span id="progText">0/9 tiết</span></div><div class="bar"><i id="progBar"></i></div></div>
-  <nav class="toc" id="toc" aria-label="Các tiết học"></nav>
-  <div class="sidefoot">Câu trả lời được lưu trên trình duyệt của thiết bị này, không gửi về giáo viên.<br><button id="reset" type="button">Đặt lại tiến độ</button><button id="clear" type="button">Xóa câu trả lời</button></div>
-</aside><div class="overlay" id="overlay"></div>
-<div class="main">
-<header class="top"><button class="menu" id="menu" type="button" aria-expanded="false">☰ Mục lục</button><div class="titlebar"><div class="crumb" id="crumb">Chủ đề 3</div><div class="ptitle" id="ptitle">Tiết 1/9</div></div><div class="tools no-print"><button id="smaller" type="button" title="Giảm cỡ chữ">A−</button><button id="larger" type="button" title="Tăng cỡ chữ">A+</button><button id="full" type="button" title="Toàn màn hình">⛶</button></div></header>
-<main class="content">
-<section class="page" data-page="tiet1"><span class="tag">TIẾT 1 · KHỞI ĐỘNG CHỦ ĐỀ</span><h2>Trách nhiệm với bản thân bắt đầu từ đâu?</h2><p class="lead">Chủ đề giúp em nhận ra khó khăn, tìm cách vượt qua và biết bảo vệ mình trong những tình huống có nguy cơ mất an toàn.</p>
-<div class="card orange"><h3>🎯 Mục tiêu chủ đề</h3><ul><li>Nêu được một số cách vượt qua khó khăn trong tình huống cụ thể và biết lập kế hoạch phù hợp.</li><li>Nhận diện một số tình huống nguy hiểm; đề xuất và thực hành cách tự bảo vệ.</li><li>Biết tìm kiếm sự hỗ trợ từ người đáng tin cậy khi cần.</li></ul></div>
-<div class="scenario"><b>Tình huống mở đầu</b><p>Minh thấy môn Toán khó, nhiều lần làm bài chưa đúng nên ngại hỏi và muốn bỏ cuộc. Theo em, Minh có thể bắt đầu từ việc nào để từng bước vượt qua khó khăn?</p></div>
-<div class="card"><p class="q">Chọn một cách em thấy hữu ích nhất để bắt đầu:</p><div class="opts" data-choice="start"><button class="opt" data-good="1">Xác định phần mình chưa hiểu, lập kế hoạch luyện tập và hỏi người có thể hỗ trợ.</button><button class="opt">Chờ đến khi tự nhiên thấy dễ hơn.</button><button class="opt">Giấu khó khăn vì sợ người khác biết.</button></div><div class="feedback" data-feedback="start"></div><button class="hintbtn" data-hint="h1">💡 Xem gợi ý</button><div class="hint" id="h1" hidden>Minh có thể xác định nguyên nhân, chia việc học thành bước vừa sức, luyện tập đều đặn, tin rằng mình có thể tiến bộ và tìm kiếm sự hỗ trợ.</div></div>
-<div class="card blue"><b>🧭 Hành trình 9 tiết</b><p>Tiết 1–4: Vượt qua khó khăn. Tiết 5–9: Tự bảo vệ trong tình huống nguy hiểm. Mỗi tiết có nhiệm vụ để em suy nghĩ, trao đổi và vận dụng.</p></div><button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button>
+  <aside class="sidebar" id="sidebar" aria-label="Mục lục">
+    <div class="brand">
+      <span class="subj">HĐTN-HN 7</span>
+      <h1>Chủ đề 3. Trách nhiệm với bản thân</h1>
+      <div class="meta">9 tiết · SGK Kết nối tri thức, tr. 19–24</div>
+    </div>
+    <div class="progress">
+      <div class="row"><span>Tiến độ</span><span id="progText">0/9 tiết</span></div>
+      <div class="bar"><i id="progBar"></i></div>
+    </div>
+    <nav class="toc" id="toc"></nav>
+    <div class="side-foot">
+      Tiến độ và câu trả lời được lưu trên <b>thiết bị đang sử dụng</b>, không gửi đi đâu.
+      <div><button type="button" id="resetProgress">Đặt lại tiến độ</button><button type="button" id="clearData">Xoá câu trả lời</button></div>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" type="button" aria-controls="sidebar" aria-expanded="false">☰ Mục lục</button>
+      <div class="tb-title"><div class="crumb" id="crumb"></div><div class="ptitle" id="ptitle"></div></div>
+      <div class="tools no-print">
+        <button type="button" id="fontDown" title="Thu nhỏ chữ">A−</button>
+        <button type="button" id="fontUp" title="Phóng to chữ">A+</button>
+        <button type="button" id="fullBtn" title="Toàn màn hình">⛶ <span class="fs-lbl">Toàn màn hình</span></button>
+      </div>
+    </header>
+
+    <main class="content">
+
+<!-- ================= TỔNG QUAN ================= -->
+<section class="page" data-page="tong-quan">
+  <h2 class="topic" tabindex="-1">Chủ đề 3. TRÁCH NHIỆM VỚI BẢN THÂN</h2>
+  <p class="src">Hoạt động trải nghiệm, hướng nghiệp 7 – Kết nối tri thức với cuộc sống · SGK trang 19–24 · 9 tiết</p>
+
+  <div class="grid g2">
+    <div class="block">
+      <div class="bh">🎯 Mục tiêu trong SGK</div>
+      <ul class="clean">
+        <li>Biết cách vượt qua khó khăn trong một số tình huống cụ thể.</li>
+        <li>Xác định được một số tình huống nguy hiểm và biết tự bảo vệ trong các tình huống đó.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <div class="bh">🌱 Sau chủ đề, em có thể</div>
+      <ul class="clean">
+        <li>Nhận biết một số khó khăn trong học tập và cuộc sống.</li>
+        <li>Chọn cách ứng phó, tìm sự hỗ trợ và lập kế hoạch vượt qua khó khăn.</li>
+        <li>Nhận biết một số tình huống có nguy cơ mất an toàn.</li>
+        <li>Chọn cách tự bảo vệ phù hợp: bình tĩnh, rời khỏi nguy hiểm, tìm người đáng tin cậy giúp đỡ.</li>
+        <li>Chia sẻ, suy ngẫm và điều chỉnh cách ứng xử của bản thân.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="bh">🗺️ Bản đồ 9 tiết <span class="src" style="margin:0;font-weight:400">(bấm vào tiết để mở)</span></div>
+    <div class="map" id="map"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh">📌 Định hướng sinh hoạt (theo SGK trang 20)</div>
+    <div class="grid g3">
+      <div class="mini"><b>Sinh hoạt dưới cờ</b><ul class="clean"><li>Diễn đàn về những tấm gương vượt khó.</li><li>Tìm hiểu về vấn đề nghiện trò chơi điện tử ở lứa tuổi thiếu niên.</li></ul></div>
+      <div class="mini"><b>Hoạt động giáo dục theo chủ đề</b><ul class="clean"><li>Rèn luyện cách vượt qua khó khăn trong một số tình huống cụ thể.</li><li>Rèn luyện kĩ năng tự bảo vệ trong tình huống nguy hiểm.</li></ul></div>
+      <div class="mini"><b>Sinh hoạt lớp</b><ul class="clean"><li>Chia sẻ kết quả rèn luyện cách vượt qua khó khăn và cảm xúc khi vượt qua được khó khăn.</li><li>Chia sẻ kết quả rèn luyện kĩ năng bảo vệ bản thân trong các tình huống nguy hiểm.</li></ul></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="bh">🧭 Cách học với bài giảng</div>
+    <ul class="clean">
+      <li>Bấm tên tiết ở mục lục bên trái, hoặc dùng nút <b>Trang trước / Trang sau</b> (phím ← → trên máy tính).</li>
+      <li>Nhãn <span class="lbl-src sgk">SGK</span>: nội dung, hoạt động trong sách giáo khoa. Nhãn <span class="lbl-src vd">Tình huống vận dụng</span>: tình huống do bài giảng xây dựng để học sinh thực hành.</li>
+      <li>Gợi ý, đáp án luôn được ẩn. Học sinh suy nghĩ trước, rồi bấm <b>Xem gợi ý</b>; bấm lại để ẩn.</li>
+      <li>Cuối mỗi tiết, bấm <b>Đánh dấu hoàn thành</b> để cập nhật tiến độ.</li>
+    </ul>
+    <div class="store-note">💾 Tiến độ và câu trả lời được lưu trên trình duyệt của <b>thiết bị đang sử dụng</b>. Bài giảng không gửi dữ liệu cho giáo viên hay máy khác. Khi dùng chung máy ở lớp, bấm “Xoá câu trả lời” ở cuối mục lục.</div>
+  </div>
 </section>
-<section class="page" data-page="tiet2"><span class="tag">TIẾT 2 · VƯỢT QUA KHÓ KHĂN</span><h2>Nhận diện khó khăn và cách ứng phó</h2><p class="lead">SGK gợi ý chia sẻ về khó khăn trong học tập, cuộc sống và những tấm gương đã vượt khó.</p>
-<div class="grid g2"><div class="card"><h3>Khó khăn có thể gặp</h3><ul><li>Chưa hiểu một nội dung học tập.</li><li>Khó sắp xếp thời gian hoặc duy trì thói quen.</li><li>Ngại giao tiếp, phát biểu hoặc nhờ giúp đỡ.</li><li>Gặp bất đồng trong hoạt động nhóm.</li></ul><p class="note">Em có thể chọn một ví dụ chung; không bắt buộc kể chuyện riêng tư.</p></div><div class="card"><h3>Chân dung vượt khó</h3><p>Hãy kể về một người em biết hoặc một tấm gương trong sách, trường, địa phương: người đó gặp khó khăn gì và đã làm gì để vượt qua?</p><textarea data-save="rolemodel" placeholder="Ghi vài ý để chia sẻ..."></textarea><button class="hintbtn" data-hint="h2">💡 Xem câu hỏi gợi ý</button><div class="hint" id="h2" hidden>Gợi ý: Khó khăn cụ thể là gì? Người đó đã kiên trì ra sao? Ai hoặc điều gì đã hỗ trợ? Em học được điều gì?</div></div></div>
-<div class="card orange"><p class="q">Thảo luận nhóm: Chọn một khó khăn thường gặp của học sinh và đề xuất cách ứng phó.</p><label>Khó khăn nhóm chọn</label><textarea data-save="groupdifficulty" placeholder="Ví dụ: chưa tự tin khi trình bày trước lớp..."></textarea><label>Cách nhóm đề xuất</label><textarea data-save="groupstrategy" placeholder="Viết các cách có thể thực hiện..."></textarea><button class="hintbtn" data-hint="h2b">💡 Mở gợi ý</button><div class="hint" id="h2b" hidden>Có thể bắt đầu bằng việc tìm nguyên nhân, chia mục tiêu thành bước nhỏ, luyện tập, trao đổi với bạn bè, thầy cô hoặc người thân phù hợp.</div></div><button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button></section>
-<section class="page" data-page="tiet3"><span class="tag">TIẾT 3 · LẬP KẾ HOẠCH</span><h2>Lập kế hoạch vượt qua khó khăn</h2><p class="lead">SGK hướng dẫn xác định khó khăn, biện pháp, thời gian, người/phương tiện hỗ trợ và kết quả dự kiến.</p>
-<div class="steps"><div class="step"><b>1. Gọi tên khó khăn</b><p>Viết cụ thể điều em muốn cải thiện.</p></div><div class="step"><b>2. Chọn biện pháp</b><p>Chia thành việc nhỏ, vừa sức và có thể thực hiện.</p></div><div class="step"><b>3. Sắp xếp thời gian</b><p>Chọn thời gian thực tế trong tuần hoặc trong tháng.</p></div><div class="step"><b>4. Tìm hỗ trợ và dự kiến kết quả</b><p>Ghi người/phương tiện hỗ trợ nếu cần và dấu hiệu tiến bộ.</p></div></div>
-<div class="card orange"><h3>Phiếu kế hoạch của em</h3><div class="tablewrap"><table class="tbl"><thead><tr><th>Khó khăn cần vượt qua</th><th>Biện pháp</th><th>Thời gian</th><th>Người/phương tiện hỗ trợ</th><th>Kết quả dự kiến</th></tr></thead><tbody><tr><td><input type="text" data-save="p3a" aria-label="Khó khăn"></td><td><input type="text" data-save="p3b" aria-label="Biện pháp"></td><td><input type="text" data-save="p3c" aria-label="Thời gian"></td><td><input type="text" data-save="p3d" aria-label="Hỗ trợ"></td><td><input type="text" data-save="p3e" aria-label="Kết quả"></td></tr></tbody></table></div><p class="note">Kế hoạch cần vừa sức và linh hoạt. Em có thể ghi kế hoạch vào vở nếu muốn giữ riêng.</p><button class="hintbtn" data-hint="h3">💡 Xem ví dụ tham khảo</button><div class="hint" id="h3" hidden>Ví dụ theo SGK: khó khăn khi giao tiếp tiếng Anh → luyện phát âm từ vựng mỗi ngày → chọn khung giờ phù hợp → nhờ người thân hoặc phương tiện học tập hỗ trợ → tự tin hơn khi giao tiếp.</div></div>
-<button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button></section>
-<section class="page" data-page="tiet4"><span class="tag">TIẾT 4 · THỰC HIỆN VÀ CHIA SẺ</span><h2>Kiên trì thực hiện, điều chỉnh và học hỏi</h2><p class="lead">Kế hoạch có ý nghĩa khi được thực hiện. Nếu chưa hiệu quả, em xem lại nguyên nhân và điều chỉnh cách làm hoặc tìm thêm hỗ trợ.</p>
-<div class="card"><h3>Kiểm tra kế hoạch</h3><div id="checklist"><label><input type="checkbox" data-save="c41"> Em đã xác định rõ việc cần làm.</label><label><input type="checkbox" data-save="c42"> Em đã thử thực hiện theo thời gian dự kiến.</label><label><input type="checkbox" data-save="c43"> Em đã ghi nhận điều tiến bộ hoặc điều còn vướng.</label><label><input type="checkbox" data-save="c44"> Em biết mình có thể nhờ ai hỗ trợ khi cần.</label></div></div>
-<div class="grid g2"><div class="card orange"><label>Điều em đã thử làm</label><textarea data-save="p4try"></textarea></div><div class="card blue"><label>Em muốn điều chỉnh điều gì?</label><textarea data-save="p4adjust"></textarea></div></div>
-<div class="card"><h3>Rút ra bài học từ tấm gương vượt khó</h3><p>Chọn một phẩm chất hoặc cách làm em muốn học tập, rồi nêu một việc nhỏ em có thể bắt đầu.</p><textarea data-save="p4lesson" placeholder="Bài học em rút ra và việc em sẽ làm..."></textarea><button class="hintbtn" data-hint="h4">💡 Xem gợi ý</button><div class="hint" id="h4" hidden>Gợi ý: kiên trì, chủ động tìm nguyên nhân, không ngại hỏi, biết chia mục tiêu thành bước nhỏ, đón nhận sự hỗ trợ phù hợp.</div></div><button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button></section>
-<section class="page" data-page="tiet5"><span class="tag">TIẾT 5 · NHẬN DIỆN NGUY CƠ</span><h2>Tình huống nào có thể không an toàn?</h2><p class="lead">Chủ động nhận ra dấu hiệu bất thường giúp em có thời gian lựa chọn cách bảo vệ bản thân.</p>
-<div class="grid g2"><div class="card"><h3>Dấu hiệu cần chú ý</h3><ul><li>Có người đe dọa, ép buộc, bắt nạt hoặc làm em thấy không an toàn.</li><li>Người lạ dụ dỗ, yêu cầu đi theo hoặc lấy tài sản.</li><li>Có nguy cơ trên đường đi, ở nơi vắng hoặc khi gặp động vật nguy hiểm.</li><li>Có lời nhắn, hình ảnh hay yêu cầu trên mạng khiến em lo sợ hoặc bị gây áp lực.</li></ul></div><div class="card orange"><h3>Em thử phân tích</h3><p>Một bạn nhận được tin nhắn đe dọa sau khi xảy ra mâu thuẫn ở trường. Bạn ấy định nhắn lại lời đe dọa để “trả đũa”. Điều gì có thể khiến tình hình xấu hơn? Bạn ấy nên tìm sự giúp đỡ ở đâu?</p><textarea data-save="p5case" placeholder="Nêu dấu hiệu nguy cơ và hướng xử lí..."></textarea><button class="hintbtn" data-hint="h5">💡 Xem gợi ý</button><div class="hint" id="h5" hidden>Không nên đáp trả bằng đe dọa. Có thể lưu lại bằng chứng, chặn/báo cáo tài khoản nếu phù hợp và báo ngay với cha mẹ, giáo viên hoặc người lớn đáng tin cậy.</div></div></div>
-<div class="card blue"><b>Lưu ý khi học:</b> Em không cần kể trước lớp trải nghiệm riêng tư khiến mình không thoải mái. Nếu điều gì đang làm em lo lắng, hãy trao đổi riêng với người lớn đáng tin cậy.</div><button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button></section>
-<section class="page" data-page="tiet6"><span class="tag">TIẾT 6 · CÁCH TỰ BẢO VỆ</span><h2>Chọn cách ứng xử an toàn</h2><p class="lead">Khi thấy nguy cơ, hãy ưu tiên rời khỏi nơi nguy hiểm nếu có thể, đến chỗ có người hỗ trợ và báo cho người lớn đáng tin cậy.</p>
-<div class="steps"><div class="step"><b>Nhận ra nguy cơ</b><p>Tin vào cảm giác không an toàn; không tự trách mình khi cần giúp đỡ.</p></div><div class="step"><b>Rời khỏi nguy cơ</b><p>Đi đến nơi an toàn, đông người hoặc gần người có trách nhiệm nếu có thể.</p></div><div class="step"><b>Nói rõ và tìm trợ giúp</b><p>Báo cho cha mẹ, thầy cô, người thân hoặc người có trách nhiệm.</p></div><div class="step"><b>Tiếp tục nhờ giúp đỡ</b><p>Nếu người đầu tiên chưa giúp được, hãy tìm một người lớn đáng tin cậy khác.</p></div></div>
-<div class="card orange"><h3>Điều SGK nhấn mạnh</h3><p>Nếu có nguy cơ bị xâm hại, hãy chạy đến nơi đông người, báo ngay cho người thân hoặc người có trách nhiệm, hoặc gọi <b>111</b> theo hướng dẫn trong SGK.</p><p class="note">Không cần tự xử lí một mình. Khi tình huống khẩn cấp, ưu tiên đến nơi an toàn và tìm người lớn hỗ trợ.</p></div>
-<div class="card"><p class="q">Chọn phản ứng phù hợp khi người lạ yêu cầu em đi theo:</p><div class="opts" data-choice="stranger"><button class="opt" data-good="1">Từ chối, giữ khoảng cách, đi đến nơi an toàn có người và báo người lớn đáng tin cậy.</button><button class="opt">Đi theo để xem người đó muốn gì.</button><button class="opt">Giữ im lặng vì sợ làm phiền người khác.</button></div><div class="feedback" data-feedback="stranger"></div></div><button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button></section>
-<section class="page" data-page="tiet7"><span class="tag">TIẾT 7 · LUYỆN TẬP TÌNH HUỐNG</span><h2>Em sẽ làm gì trong tình huống này?</h2><p class="lead">Thảo luận theo nhóm. Chọn hướng xử lí an toàn; không cần diễn lại hành động nguy hiểm.</p>
-<div class="scenario"><b>Tình huống 1 · Bị đe dọa trên mạng</b><p>Hưng và Huy bất đồng khi làm hộp cơm. Hưng nói xấu Huy trên mạng và gửi lời đe dọa.</p><button class="hintbtn" data-hint="h71">💡 Mở hướng xử lí tham khảo</button><div class="hint" id="h71" hidden>Không đáp trả bằng lời đe dọa; lưu lại nội dung cần thiết, báo cho cha mẹ hoặc giáo viên để được hỗ trợ và xử lí.</div></div>
-<div class="scenario"><b>Tình huống 2 · Người lạ yêu cầu đưa xe</b><p>Trên đường về, hai người lạ chặn đường và yêu cầu Toàn đưa chiếc xe đạp mới.</p><button class="hintbtn" data-hint="h72">💡 Mở hướng xử lí tham khảo</button><div class="hint" id="h72" hidden>Ưu tiên rời khỏi nguy cơ nếu có thể, tìm chỗ đông người/người có trách nhiệm và gọi người thân hỗ trợ. Không cố tranh cãi hoặc chống trả theo cách làm tăng nguy hiểm.</div></div>
-<div class="scenario"><b>Tình huống 3 · Bị người lạ đi theo</b><p>Nhân đi về lúc trời tối và nhận thấy một người lạ đi theo phía sau.</p><button class="hintbtn" data-hint="h73">💡 Mở hướng xử lí tham khảo</button><div class="hint" id="h73" hidden>Đi đến nơi sáng, đông người hoặc cửa hàng có người lớn; gọi người thân/người đáng tin cậy. Không đi vào nơi vắng để đối chất.</div></div>
-<div class="scenario"><b>Tình huống 4 · Gặp rắn trên đường</b><p>Nam và Hoài đang đi trên con đường nhỏ thì thấy một con rắn bò ra.</p><button class="hintbtn" data-hint="h74">💡 Mở hướng xử lí tham khảo</button><div class="hint" id="h74" hidden>Giữ khoảng cách, không chạm vào hoặc tìm cách bắt rắn; bình tĩnh lùi ra khỏi khu vực và báo người lớn.</div></div>
-<div class="card blue"><b>Trao đổi thêm:</b> Mạng xã hội có thể giúp kết nối, nhưng không có nghĩa mọi người trên mạng đều đáng tin. Hãy giữ thông tin cá nhân và nhờ người lớn hỗ trợ khi bị đe dọa, dụ dỗ hoặc gây áp lực.</div><button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button></section>
-<section class="page" data-page="tiet8"><span class="tag">TIẾT 8 · SẢN PHẨM TUYÊN TRUYỀN</span><h2>Thiết kế thông điệp tự bảo vệ</h2><p class="lead">Theo SGK, nhóm có thể thiết kế áp phích, video clip, tiểu phẩm hoặc sản phẩm phù hợp để hướng dẫn cách tự bảo vệ.</p>
-<div class="card orange"><h3>Chọn sản phẩm nhóm</h3><div class="opts" data-choice="product"><button class="opt">Áp phích</button><button class="opt">Video clip ngắn</button><button class="opt">Tiểu phẩm tình huống</button><button class="opt">Tờ hướng dẫn</button></div><div class="feedback" data-feedback="product"></div></div>
-<div class="grid g2"><div class="card"><label>Thông điệp chính</label><textarea data-save="p8message" placeholder="Ví dụ: Nhận ra nguy cơ – rời đến nơi an toàn – báo người đáng tin cậy."></textarea></div><div class="card"><label>Ba ý nhóm muốn hướng dẫn</label><textarea data-save="p8steps" placeholder="1. ... 2. ... 3. ..."></textarea></div></div>
-<div class="card blue"><h3>Tiêu chí để xem lại sản phẩm</h3><ul><li>Thông điệp dễ hiểu, phù hợp với học sinh lớp 7.</li><li>Cách hướng dẫn tập trung vào tự bảo vệ và tìm kiếm trợ giúp.</li><li>Không mô tả chi tiết gây sợ hãi, không hướng dẫn hành động nguy hiểm.</li><li>Không đổ lỗi cho người gặp tình huống nguy hiểm.</li></ul></div><button class="hintbtn" data-hint="h8">💡 Xem gợi ý thông điệp</button><div class="hint" id="h8" hidden>“Nếu thấy không an toàn, hãy rời đến nơi có người hỗ trợ và báo ngay cho người lớn đáng tin cậy.”</div><button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button></section>
-<section class="page" data-page="tiet9"><span class="tag">TIẾT 9 · ÔN TẬP VÀ ĐÁNH GIÁ</span><h2>Em đã biết cách chịu trách nhiệm với bản thân?</h2><p class="lead">Tự đánh giá theo tiêu chí của SGK Chủ đề 3. Đây là dịp nhận ra điều đã làm được và việc cần tiếp tục rèn luyện.</p>
-<div class="card orange"><h3>Phiếu tự đánh giá</h3><div class="tablewrap"><table class="tbl"><thead><tr><th>Tiêu chí</th><th>Đã làm được</th><th>Đang rèn luyện</th><th>Việc em sẽ tiếp tục làm</th></tr></thead><tbody>
-<tr><td>Nêu được ít nhất 3 cách vượt qua khó khăn trong tình huống cụ thể.</td><td><input type="radio" name="r1" data-save="r1a"></td><td><input type="radio" name="r1" data-save="r1b"></td><td><input type="text" data-save="r1c"></td></tr>
-<tr><td>Thực hiện được ít nhất 1 cách vượt qua khó khăn cụ thể.</td><td><input type="radio" name="r2" data-save="r2a"></td><td><input type="radio" name="r2" data-save="r2b"></td><td><input type="text" data-save="r2c"></td></tr>
-<tr><td>Xác định được ít nhất 3 tình huống nguy hiểm.</td><td><input type="radio" name="r3" data-save="r3a"></td><td><input type="radio" name="r3" data-save="r3b"></td><td><input type="text" data-save="r3c"></td></tr>
-<tr><td>Nêu được ít nhất 3 biện pháp tự bảo vệ và thực hành cách phù hợp.</td><td><input type="radio" name="r4" data-save="r4a"></td><td><input type="radio" name="r4" data-save="r4b"></td><td><input type="text" data-save="r4c"></td></tr>
-</tbody></table></div></div>
-<div class="card"><h3>Phiếu ra cửa</h3><label>1. Một cách em sẽ dùng khi gặp khó khăn:</label><textarea data-save="exit1"></textarea><label>2. Một dấu hiệu cho thấy tình huống có thể nguy hiểm:</label><textarea data-save="exit2"></textarea><label>3. Người lớn đáng tin cậy em có thể tìm đến:</label><textarea data-save="exit3"></textarea><button class="hintbtn" data-hint="h9">💡 Xem gợi ý tự kiểm tra</button><div class="hint" id="h9" hidden>Em có thể kiểm tra: mình đã nêu được cách tìm nguyên nhân, lập kế hoạch và nhờ hỗ trợ chưa? Mình có biết rời khỏi nguy cơ và báo người lớn đáng tin cậy chưa?</div></div>
-<div class="card green"><b>🌱 Điều em mang theo:</b><p>Gặp khó khăn, em có thể từng bước tìm cách giải quyết và tìm sự hỗ trợ. Khi không an toàn, em có quyền nói ra, rời khỏi nguy cơ và nhờ người đáng tin cậy giúp đỡ.</p></div><button class="btn complete">✓ Đánh dấu hoàn thành tiết này</button></section>
-</main>
-<footer class="pager no-print"><button id="prev" type="button">◀ Trước</button><div class="pos" id="pos">Tiết 1/9 · Dùng phím ← → để chuyển tiết</div><button class="next" id="next" type="button">Tiếp theo ▶</button></footer>
-</div></div>
+
+<!-- ================= TIẾT 1 ================= -->
+<section class="page" data-page="t1">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 1</span>Khởi động chủ đề – Nhận diện khó khăn</h2>
+  <p class="src">Nội dung 1. Vượt qua khó khăn · SGK tr. 19, 21 · Hoạt động 1 (ý 1, 2)</p>
+  <div class="goal"><b>Mục tiêu:</b> Kể được tấm gương vượt khó; nhận ra một số khó khăn của bản thân trong học tập và cuộc sống.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Khởi động: Bức tranh leo núi <span class="lbl-src sgk">SGK tr. 19</span></div>
+    <p>Quan sát tranh mở đầu chủ đề: một bạn đang leo vách núi, đội mũ bảo hộ, có dây an toàn.</p>
+    <p class="task">❓ Để lên tới đỉnh, bạn ấy cần những gì? Điều đó giống việc vượt qua khó khăn ở điểm nào?</p>
+    <textarea data-save="t1_kd"></textarea>
+    <button class="hint-btn" type="button" data-hint="h-t1-kd">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t1-kd" hidden>Cần kiên trì, đi từng bước, tin vào bản thân và có đồ bảo hộ để an toàn. Vượt qua khó khăn cũng vậy: cố gắng từng bước, không bỏ cuộc, và biết giữ an toàn cho mình. Đó là hai nội dung của chủ đề: <b>vượt qua khó khăn</b> và <b>tự bảo vệ</b>.</div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Khám phá: Kể về tấm gương vượt khó <span class="lbl-src sgk">HĐ1 – ý 1</span></div>
+    <p class="task">Kể về một tấm gương vượt khó mà em biết: Họ đã gặp khó khăn gì? Họ vượt qua bằng cách nào?</p>
+    <div class="grid g2">
+      <div><label class="lbl">Khó khăn họ gặp</label><textarea data-save="t1_gk"></textarea></div>
+      <div><label class="lbl">Cách họ vượt qua</label><textarea data-save="t1_gc"></textarea></div>
+    </div>
+    <button class="hint-btn" type="button" data-hint="h-t1-g">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t1-g" hidden>Có thể kể về người trong gia đình, bạn bè, thầy cô, người ở địa phương hoặc người em biết qua sách báo. Khi kể, nêu rõ: <b>hoàn cảnh khó khăn → việc họ đã làm → kết quả → điều em học được</b>. Giáo viên khen những chi tiết cho thấy sự kiên trì, cố gắng và biết nhờ hỗ trợ.</div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Thực hành: Khó khăn em đã từng gặp <span class="lbl-src sgk">HĐ1 – ý 2</span></div>
+    <p><span class="bubble">💬 “Mình thấy môn Toán rất khó.”</span></p>
+    <p class="task">Chọn những khó khăn em đã từng gặp (không có đúng/sai, mỗi bạn một hoàn cảnh):</p>
+    <div><b>📚 Trong học tập</b></div><div id="t1-chips-a"></div>
+    <div style="margin-top:.4rem"><b>🏡 Trong cuộc sống</b></div><div id="t1-chips-b"></div>
+    <div class="fb info" id="t1-chips-fb"></div>
+    <label class="lbl">Khó khăn khác của em (nếu có):</label>
+    <textarea data-save="t1_kk"></textarea>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">4</span>Đúng hay sai?</div>
+    <div id="t1-ts"></div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ</div>
+    Ai cũng có thể gặp khó khăn trong học tập và cuộc sống. Nhận ra khó khăn của mình là bước đầu tiên để vượt qua nó. Những tấm gương vượt khó cho em thêm động lực.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Em hoàn thành tiết học khi: kể được 1 tấm gương vượt khó và nêu được ít nhất 2 khó khăn của bản thân.
+  </div>
+</section>
+
+<!-- ================= TIẾT 2 ================= -->
+<section class="page" data-page="t2">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 2</span>Cách vượt qua khó khăn</h2>
+  <p class="src">Nội dung 1. Vượt qua khó khăn · SGK tr. 21 · Hoạt động 1 (ý 2, 3)</p>
+  <div class="goal"><b>Mục tiêu:</b> Chia sẻ cách đã dùng để vượt qua khó khăn; phân biệt cách ứng phó phù hợp và chưa phù hợp.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Khởi động</div>
+    <p><span class="bubble">💬 “Mình thấy môn Toán rất khó.”</span></p>
+    <p class="task">❓ Nếu bạn nói với em như vậy, em sẽ nói gì để giúp bạn? Em đã từng vượt qua một khó khăn bằng cách nào?</p>
+    <textarea data-save="t2_kd"></textarea>
+    <button class="hint-btn" type="button" data-hint="h-t2-kd">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t2-kd" hidden>Ví dụ: “Bạn thấy khó ở phần nào? Mình cùng xem lại nhé”, “Mình hỏi thầy cô thêm nhé”. Giáo viên ghi nhận các cách học sinh đã dùng, chưa vội nhận xét đúng/sai.</div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Khám phá: Cách bạn Minh vượt qua khó khăn môn Toán <span class="lbl-src sgk">SGK tr. 21</span></div>
+    <div class="grid g4">
+      <div class="mini"><span class="ico">🔍</span><br><b>Xác định nguyên nhân</b> vì sao chưa học tốt môn Toán.</div>
+      <div class="mini"><span class="ico">🗓️</span><br><b>Xây dựng và thực hiện kế hoạch</b> học tập môn Toán.</div>
+      <div class="mini"><span class="ico">🌞</span><br><b>Suy nghĩ tích cực:</b> mình hoàn toàn có thể tiến bộ.</div>
+      <div class="mini"><span class="ico">🤝</span><br><b>Tìm kiếm sự hỗ trợ.</b></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Thực hành: Cách ứng phó nào phù hợp? <span class="lbl-src vd">Tình huống vận dụng</span></div>
+    <p>Khi gặp bài học khó, bạn A đã nghĩ tới các cách sau. Em hãy chọn <b>Phù hợp</b> hoặc <b>Chưa phù hợp</b> cho từng cách.</p>
+    <div id="t2-cope"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">4</span>Thảo luận nhóm <span class="lbl-src sgk">HĐ1 – ý 3</span></div>
+    <p class="task">Nhóm chọn một khó khăn mà các bạn đã gặp và thảo luận cách vượt qua.</p>
+    <div class="grid g2">
+      <div><label class="lbl">Khó khăn nhóm chọn</label><textarea data-save="t2_n1"></textarea></div>
+      <div><label class="lbl">Nguyên nhân</label><textarea data-save="t2_n2"></textarea></div>
+      <div><label class="lbl">Cách vượt qua (ít nhất 3 cách)</label><textarea data-save="t2_n3"></textarea></div>
+      <div><label class="lbl">Ai/cái gì có thể hỗ trợ</label><textarea data-save="t2_n4"></textarea></div>
+    </div>
+    <button class="hint-btn" type="button" data-hint="h-t2-n">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t2-n" hidden>Dựa theo cách của bạn Minh: tìm nguyên nhân → lập kế hoạch → suy nghĩ tích cực → tìm hỗ trợ. Ví dụ với khó khăn “ngại phát biểu”: chuẩn bị trước ý định nói, tập nói trước nhóm nhỏ, tự nhủ “nói sai cũng là đang học”, nhờ bạn cùng bàn động viên. Giáo viên khen nhóm nêu được cách cụ thể, làm được ngay.</div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ</div>
+    Để vượt qua khó khăn, em có thể: tìm nguyên nhân, lập và thực hiện kế hoạch, suy nghĩ tích cực, tìm kiếm sự hỗ trợ. Tránh né, bỏ cuộc hay làm thay bằng cách không trung thực không giúp em tiến bộ.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Em nêu được ít nhất 3 cách vượt qua khó khăn trong một trường hợp cụ thể (tiêu chí trong Đánh giá Chủ đề 3).
+  </div>
+</section>
+
+<!-- ================= TIẾT 3 ================= -->
+<section class="page" data-page="t3">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 3</span>Tìm người và nguồn hỗ trợ</h2>
+  <p class="src">Nội dung 1. Vượt qua khó khăn · SGK tr. 21–22 (“Tìm kiếm sự hỗ trợ”; cột “Người / phương tiện hỗ trợ” trong kế hoạch)</p>
+  <div class="goal"><b>Mục tiêu:</b> Kể được những người, phương tiện có thể hỗ trợ em; biết chọn nguồn hỗ trợ phù hợp với từng khó khăn.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Khởi động</div>
+    <p class="task">❓ Khi gặp khó khăn, em thường tìm đến ai? (chọn tất cả những người phù hợp với em)</p>
+    <div id="t3-chips"></div>
+    <div class="fb info" id="t3-chips-fb"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Khám phá: Nguồn hỗ trợ quanh em</div>
+    <div class="grid g3">
+      <div class="mini"><span class="ico">👨‍👩‍👧</span><br><b>Gia đình</b><br>Bố mẹ, ông bà, anh chị, người thân.</div>
+      <div class="mini"><span class="ico">🏫</span><br><b>Nhà trường</b><br>Thầy cô chủ nhiệm, thầy cô bộ môn, bạn bè.</div>
+      <div class="mini"><span class="ico">💻</span><br><b>Phương tiện</b><br>Sách, tài liệu; máy tính hoặc điện thoại có kết nối internet (ví dụ trong SGK).</div>
+    </div>
+    <p style="margin-top:.6rem">Trong bảng kế hoạch của SGK, cột hỗ trợ ghi <b>“(nếu cần)”</b>: em tự cố gắng trước, khi cần thì nhờ giúp đỡ. Nhờ giúp đỡ không phải là yếu kém.</p>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Thực hành: Chọn nguồn hỗ trợ phù hợp <span class="lbl-src vd">Tình huống vận dụng</span></div>
+    <p>Mỗi khó khăn có thể có nhiều nguồn hỗ trợ. Hãy chọn nguồn em thấy <b>phù hợp nhất</b> và đọc phản hồi.</p>
+    <div id="t3-match"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">4</span>Bản đồ hỗ trợ của em</div>
+    <p class="task">Ghi tên (hoặc cách gọi) những người/phương tiện em có thể tìm đến:</p>
+    <div class="grid g3">
+      <div><label class="lbl">👨‍👩‍👧 Trong gia đình</label><textarea data-save="t3_gd"></textarea></div>
+      <div><label class="lbl">🏫 Ở trường</label><textarea data-save="t3_tr"></textarea></div>
+      <div><label class="lbl">💻 Phương tiện, tài liệu</label><textarea data-save="t3_pt"></textarea></div>
+    </div>
+    <button class="hint-btn" type="button" data-hint="h-t3-cn">💡 Xem gợi ý: cách nhờ giúp đỡ</button>
+    <div class="hint" id="h-t3-cn" hidden>Gợi ý của bài giảng: nói rõ <b>em đang gặp khó khăn gì</b>, <b>em đã thử làm gì</b> và <b>em cần giúp điều gì</b>. Ví dụ: “Thưa cô, em chưa hiểu cách giải dạng bài này, em đã xem lại ví dụ nhưng vẫn sai. Cô có thể giảng lại giúp em được không ạ?”</div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ</div>
+    Quanh em có nhiều người và phương tiện có thể hỗ trợ: gia đình, thầy cô, bạn bè, sách vở, thiết bị học tập. Biết tìm đúng người, nói rõ điều mình cần sẽ giúp em vượt qua khó khăn nhanh hơn.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Em kể được ít nhất 3 người hoặc phương tiện có thể hỗ trợ mình và chọn được nguồn hỗ trợ phù hợp cho một khó khăn cụ thể.
+  </div>
+</section>
+
+<!-- ================= TIẾT 4 ================= -->
+<section class="page" data-page="t4">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 4</span>Lập kế hoạch vượt qua khó khăn</h2>
+  <p class="src">Nội dung 1. Vượt qua khó khăn · SGK tr. 22 · Hoạt động 2 (ý 1, 2)</p>
+  <div class="goal"><b>Mục tiêu:</b> Xác định khó khăn cần vượt qua và lập được kế hoạch cụ thể (một tuần hoặc một tháng) theo mẫu SGK.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Khởi động: Đọc kế hoạch mẫu <span class="lbl-src sgk">SGK tr. 22</span></div>
+    <div class="table-wrap"><table class="tbl stack">
+      <thead><tr><th>Khó khăn bản thân cần vượt qua</th><th>Biện pháp vượt qua khó khăn</th><th>Thời gian</th><th>Người / phương tiện hỗ trợ (nếu cần)</th><th>Kết quả dự kiến</th></tr></thead>
+      <tbody><tr>
+        <td data-label="Khó khăn">Gặp khó khăn khi giao tiếp bằng tiếng Anh.</td>
+        <td data-label="Biện pháp">Luyện phát âm các từ vựng tiếng Anh hằng ngày.</td>
+        <td data-label="Thời gian">Từ 19g đến 19g30 hằng ngày.</td>
+        <td data-label="Hỗ trợ">Máy tính hoặc điện thoại có kết nối internet.</td>
+        <td data-label="Kết quả dự kiến">Tự tin khi giao tiếp bằng tiếng Anh.</td>
+      </tr></tbody>
+    </table></div>
+    <p class="task">❓ Một kế hoạch vượt khó gồm những phần nào?</p>
+    <button class="hint-btn" type="button" data-hint="h-t4-kd" data-kind="dapan">🔑 Xem đáp án</button>
+    <div class="hint" id="h-t4-kd" hidden>Gồm 5 phần: khó khăn cần vượt qua · biện pháp · thời gian · người/phương tiện hỗ trợ (nếu cần) · kết quả dự kiến.</div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Sắp xếp các bước lập và thực hiện kế hoạch</div>
+    <p>Bấm lần lượt các bước theo thứ tự hợp lí. Bấm vào bước đã chọn để bỏ ra.</p>
+    <div class="grid g2">
+      <div><b>Các bước</b><div class="order-pool" id="t4-pool"></div></div>
+      <div><b>Thứ tự của em</b><div class="order-seq" id="t4-seq"></div></div>
+    </div>
+    <button class="btn" type="button" id="t4-check">Kiểm tra</button>
+    <button class="btn ghost" type="button" id="t4-reset">Làm lại</button>
+    <div class="fb" id="t4-fb"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Thực hành: Kế hoạch vượt qua khó khăn của em <span class="lbl-src sgk">HĐ2 – ý 1, 2</span></div>
+    <label class="lbl">Thời gian thực hiện kế hoạch:</label>
+    <div class="choices" id="t4-dur"></div>
+    <div class="table-wrap"><table class="tbl stack" id="t4-plan">
+      <thead><tr><th>Khó khăn cần vượt qua</th><th>Biện pháp</th><th>Thời gian</th><th>Người / phương tiện hỗ trợ</th><th>Kết quả dự kiến</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <button class="btn" type="button" id="t4-plan-check">Kiểm tra kế hoạch</button>
+    <div class="fb" id="t4-plan-fb"></div>
+    <button class="hint-btn" type="button" data-hint="h-t4-p">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t4-p" hidden>Một kế hoạch tốt: khó khăn ghi rõ (không chung chung); biện pháp làm được ngay, vừa sức; thời gian cụ thể (giờ nào, mấy buổi); kết quả dự kiến có thể kiểm tra được. Ví dụ: “Ngại phát biểu → mỗi tuần giơ tay phát biểu ít nhất 2 lần trong giờ Ngữ văn → trong 1 tháng → nhờ bạn cùng bàn nhắc → mạnh dạn hơn khi phát biểu”.</div>
+    <div class="store-note">💾 Kế hoạch lưu trên thiết bị đang sử dụng. Em nên chép vào vở để theo dõi.</div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ</div>
+    Kế hoạch vượt khó cần cụ thể: biết rõ mình gặp khó khăn gì, làm gì để vượt qua, làm khi nào, ai hỗ trợ và mong đạt kết quả gì.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Em hoàn thành ít nhất 1 dòng kế hoạch đủ 5 cột (bấm “Kiểm tra kế hoạch” để xem).
+  </div>
+</section>
+
+<!-- ================= TIẾT 5 ================= -->
+<section class="page" data-page="t5">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 5</span>Thực hiện, chia sẻ và điều chỉnh kế hoạch</h2>
+  <p class="src">Nội dung 1. Vượt qua khó khăn · SGK tr. 22 · Hoạt động 2 (ý 3, 4), Hoạt động 3</p>
+  <div class="goal"><b>Mục tiêu:</b> Theo dõi việc thực hiện kế hoạch, chia sẻ kết quả, điều chỉnh khi cần; rút ra bài học về sự kiên trì và tìm sự trợ giúp từ tấm gương vượt khó.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Khởi động</div>
+    <p class="task">❓ Sau những ngày thực hiện kế hoạch, em cảm thấy thế nào?</p>
+    <div class="choices" id="t5-feel"></div>
+    <div class="fb info" id="t5-feel-fb"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Nhật kí thực hiện kế hoạch <span class="lbl-src sgk">HĐ2 – ý 3</span></div>
+    <p>Đánh dấu những ngày em đã thực hiện. Lưu lại kết quả bằng <b>hình ảnh, bài viết hoặc sản phẩm</b> đã làm.</p>
+    <div class="table-wrap"><table class="tbl stack" id="t5-log"><thead><tr><th>Ngày</th><th class="c">Đã thực hiện</th><th>Ghi chú (làm được gì, gặp trở ngại gì)</th></tr></thead><tbody></tbody></table></div>
+    <div class="fb info" id="t5-log-fb"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Chia sẻ và điều chỉnh <span class="lbl-src sgk">HĐ2 – ý 4</span></div>
+    <div class="grid g3">
+      <div><label class="lbl">😊 Điều em đã làm được</label><textarea data-save="t5_ok"></textarea></div>
+      <div><label class="lbl">🤔 Trở ngại còn gặp</label><textarea data-save="t5_tn"></textarea></div>
+      <div><label class="lbl">🔧 Em sẽ điều chỉnh gì</label><textarea data-save="t5_dc"></textarea></div>
+    </div>
+    <button class="hint-btn" type="button" data-hint="h-t5-dc">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t5-dc" hidden>Nếu nhiều ngày chưa làm được: có thể giảm bớt thời gian mỗi buổi, đổi sang giờ phù hợp hơn, chia nhỏ việc, hoặc nhờ người thân nhắc nhở. Điều chỉnh kế hoạch là bình thường, không phải thất bại. Giáo viên mời học sinh chia sẻ cả cảm xúc khi vượt qua được khó khăn.</div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">4</span>Sưu tầm tấm gương vượt khó <span class="lbl-src sgk">HĐ3</span></div>
+    <p class="task">Sưu tầm tấm gương vượt khó ở lớp, trường, địa phương và rút ra bài học cho bản thân.</p>
+    <div class="grid g2">
+      <div><label class="lbl">Tấm gương (ai, ở đâu)</label><textarea data-save="t5_tg1"></textarea></div>
+      <div><label class="lbl">Khó khăn và cách vượt qua</label><textarea data-save="t5_tg2"></textarea></div>
+      <div><label class="lbl">Bài học kinh nghiệm cho em</label><textarea data-save="t5_tg3"></textarea></div>
+      <div><label class="lbl">Điều em sẽ làm theo</label><textarea data-save="t5_tg4"></textarea></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">5</span>Đúng hay sai?</div>
+    <div id="t5-ts"></div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ</div>
+    Vượt qua khó khăn cần thời gian và sự kiên trì. Hãy theo dõi việc thực hiện, chia sẻ kết quả, điều chỉnh kế hoạch khi cần và mạnh dạn tìm sự trợ giúp.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Em thực hiện được ít nhất 1 cách vượt qua khó khăn trong tình huống cụ thể và chia sẻ được kết quả (tiêu chí trong Đánh giá Chủ đề 3).
+  </div>
+</section>
+
+<!-- ================= TIẾT 6 ================= -->
+<section class="page" data-page="t6">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 6</span>Nhận diện tình huống nguy hiểm</h2>
+  <p class="src">Nội dung 2. Tự bảo vệ trong tình huống nguy hiểm · SGK tr. 22–23 · Hoạt động 1 (ý 1)</p>
+  <div class="goal"><b>Mục tiêu:</b> Kể được một số tình huống nguy hiểm trong cuộc sống; phân biệt việc làm an toàn và việc có nguy cơ mất an toàn.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Khởi động</div>
+    <p class="task">❓ Theo em, thế nào là một tình huống nguy hiểm? Kể một tình huống nguy hiểm mà em biết.</p>
+    <textarea data-save="t6_kd"></textarea>
+    <button class="hint-btn" type="button" data-hint="h-t6-kd">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t6-kd" hidden>Là tình huống có thể gây hại đến sức khoẻ, tính mạng, tinh thần hoặc tài sản của em. Giáo viên ghi nhanh các tình huống học sinh kể lên bảng để dùng cho các hoạt động sau. <b>Lưu ý:</b> học sinh chỉ kể, không diễn lại hành vi nguy hiểm; không ép học sinh kể chuyện riêng nếu các em không muốn.</div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Khám phá: Quan sát tranh <span class="lbl-src sgk">SGK tr. 23</span></div>
+    <div class="grid g2">
+      <div class="situ"><span class="st">Tranh 1</span><br>Ở sân trường, một bạn nữ ngồi co ro dưới đất. Hai bạn khác đứng chỉ tay, nói: <i>“Cấm đi đường này!”</i></div>
+      <div class="situ"><span class="st">Tranh 2</span><br>Một bạn nữ đi xe đạp trên đường. Phía sau, một người lạ đi xe máy cứ bám theo. Bạn nghĩ: <i>“Sao chú ấy cứ theo mình mãi thế?”</i></div>
+    </div>
+    <p class="task">❓ Mỗi bạn trong tranh đang gặp nguy cơ gì?</p>
+    <textarea data-save="t6_tranh"></textarea>
+    <button class="hint-btn" type="button" data-hint="h-t6-tr">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t6-tr" hidden><b>Tranh 1:</b> bạn đang bị bắt nạt, đe doạ ở trường, có thể bị tổn thương về tinh thần và thân thể.<br><b>Tranh 2:</b> bạn đang bị người lạ đi theo, có nguy cơ bị hại hoặc bị xâm hại.</div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Thực hành: An toàn hay có nguy cơ? <span class="lbl-src vd">Tình huống vận dụng</span></div>
+    <div id="t6-sort"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">4</span>Tình huống nguy hiểm thường gặp ở đâu?</div>
+    <p style="margin-top:0">Bài giảng nhóm các tình huống trong SGK theo nơi thường gặp:</p>
+    <div class="grid g4">
+      <div class="mini"><span class="ico">🏫</span><br><b>Ở trường</b><br>Bị bắt nạt, đe doạ.</div>
+      <div class="mini"><span class="ico">🛣️</span><br><b>Trên đường</b><br>Người lạ đi theo, chặn đường, đòi tài sản.</div>
+      <div class="mini"><span class="ico">📱</span><br><b>Trên mạng</b><br>Bị nói xấu, đe doạ; người lạ làm quen.</div>
+      <div class="mini"><span class="ico">🌳</span><br><b>Ngoài thiên nhiên</b><br>Gặp rắn, con vật nguy hiểm ở nơi cây cối rậm rạp.</div>
+    </div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ</div>
+    Tình huống nguy hiểm có thể xảy ra ở trường, trên đường, trên mạng hay ngoài thiên nhiên. Nhận ra sớm dấu hiệu nguy hiểm giúp em kịp thời tự bảo vệ.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Em xác định được ít nhất 3 tình huống nguy hiểm (tiêu chí trong Đánh giá Chủ đề 3).
+  </div>
+</section>
+
+<!-- ================= TIẾT 7 ================= -->
+<section class="page" data-page="t7">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 7</span>Cách tự bảo vệ trong tình huống nguy hiểm</h2>
+  <p class="src">Nội dung 2. Tự bảo vệ trong tình huống nguy hiểm · SGK tr. 23 · Hoạt động 1 (ý 2), Hoạt động 2</p>
+  <div class="goal"><b>Mục tiêu:</b> Nêu được cách tự bảo vệ trong một số tình huống nguy hiểm; chọn được cách xử lí an toàn.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Khởi động <span class="lbl-src sgk">HĐ1 – ý 2</span></div>
+    <p class="task">❓ Nếu là bạn trong Tranh 1 hoặc Tranh 2 (tiết 6), em sẽ tự bảo vệ mình như thế nào?</p>
+    <textarea data-save="t7_kd"></textarea>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Khám phá: Những điều cần nhớ để tự bảo vệ</div>
+    <div class="grid g4">
+      <div class="mini"><span class="ico">😮‍💨</span><br><b>Giữ bình tĩnh</b><br>Bình tĩnh để suy nghĩ cách xử lí.</div>
+      <div class="mini"><span class="ico">🏃</span><br><b>Rời khỏi nguy hiểm</b><br>Khi có thể, đến chỗ đông người.</div>
+      <div class="mini"><span class="ico">📣</span><br><b>Báo ngay người tin cậy</b><br>Người thân, thầy cô, người có trách nhiệm.</div>
+      <div class="mini"><span class="ico">🛡️</span><br><b>An toàn là trên hết</b><br>Không chống trả liều lĩnh; tính mạng quan trọng hơn đồ vật.</div>
+    </div>
+    <div class="safety" style="margin-top:.8rem">
+      <b>Gợi ý trong SGK (tr. 23):</b> Nếu có nguy cơ bị xâm hại tình dục →
+      <ul class="clean"><li>Chạy đến chỗ đông người.</li><li>Báo ngay sự việc với người thân, người có trách nhiệm hoặc gọi cho số điện thoại 111.</li></ul>
+      <small>Số điện thoại 111 được nêu trong SGK. Bài giảng không đưa thêm số điện thoại nào khác.</small>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Thực hành: Chọn cách xử lí</div>
+    <div id="t7-mcq"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">4</span>Thảo luận nhóm: “Nếu… thì em sẽ…” <span class="lbl-src sgk">HĐ2</span></div>
+    <p class="task">Mỗi nhóm chọn 2 tình huống nguy hiểm (từ tiết 6) và đưa ra cách tự bảo vệ theo mẫu SGK.</p>
+    <div class="grid g2">
+      <div><label class="lbl">Nếu… (tình huống 1)</label><textarea data-save="t7_n1a"></textarea><label class="lbl">➜ Em sẽ…</label><textarea data-save="t7_n1b"></textarea></div>
+      <div><label class="lbl">Nếu… (tình huống 2)</label><textarea data-save="t7_n2a"></textarea><label class="lbl">➜ Em sẽ…</label><textarea data-save="t7_n2b"></textarea></div>
+    </div>
+    <button class="hint-btn" type="button" data-hint="h-t7-n">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t7-n" hidden>Ví dụ: Nếu bị bạn nhắn tin đe doạ trên mạng → không trả lời gây căng thẳng thêm, giữ lại tin nhắn, báo ngay cho bố mẹ, thầy cô chủ nhiệm. Giáo viên nhận xét các cách xử lí theo hướng: có giữ an toàn cho bản thân không? có tìm người lớn tin cậy không?</div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ</div>
+    Khi gặp nguy hiểm: <b>bình tĩnh – rời khỏi nguy hiểm khi có thể – đến chỗ đông người – báo ngay cho người lớn đáng tin cậy</b>. Gặp nguy hiểm không phải lỗi của em; điều quan trọng là em được an toàn.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Em xác định được ít nhất 3 biện pháp tự bảo vệ trong các tình huống nguy hiểm cụ thể (tiêu chí trong Đánh giá Chủ đề 3).
+  </div>
+</section>
+
+<!-- ================= TIẾT 8 ================= -->
+<section class="page" data-page="t8">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 8</span>Rèn luyện kĩ năng tự bảo vệ</h2>
+  <p class="src">Nội dung 2. Tự bảo vệ trong tình huống nguy hiểm · SGK tr. 23–24 · Hoạt động 3</p>
+  <div class="goal"><b>Mục tiêu:</b> Đưa ra cách xử lí an toàn cho các tình huống trong SGK; nhìn nhận đúng về mạng xã hội.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Khởi động</div>
+    <p class="task">❓ Nhắc lại 4 điều cần nhớ để tự bảo vệ (tiết 7).</p>
+    <button class="hint-btn" type="button" data-hint="h-t8-kd" data-kind="dapan">🔑 Xem đáp án</button>
+    <div class="hint" id="h-t8-kd" hidden>Giữ bình tĩnh · Rời khỏi nguy hiểm, đến chỗ đông người · Báo ngay người lớn tin cậy · An toàn của bản thân là trên hết.</div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Thực hành: Xử lí 4 tình huống <span class="lbl-src sgk">HĐ3 – ý 1</span></div>
+    <p style="margin-top:0">Thảo luận nhóm, chọn cách xử lí, sau đó viết thêm ý của nhóm. <b>Chỉ thảo luận và nói cách xử lí, không diễn lại cảnh nguy hiểm.</b></p>
+    <div id="t8-cases"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Tranh biện <span class="lbl-src sgk">HĐ3 – ý 2</span></div>
+    <div class="situ"><b>Quan niệm:</b> “Mạng xã hội là nơi thích hợp để tìm ra những người bạn và chia sẻ các thông tin, khó có thể có nguy hiểm gì ở đây.”</div>
+    <p class="task">Nhóm em chọn:</p>
+    <div class="choices" id="t8-side"></div>
+    <label class="lbl">Lí lẽ, lập luận, ví dụ của nhóm</label>
+    <textarea data-save="t8_tb" style="min-height:5em"></textarea>
+    <button class="hint-btn" type="button" data-hint="h-t8-tb">💡 Xem gợi ý</button>
+    <div class="hint" id="h-t8-tb" hidden>
+      <b>Gợi ý trong SGK:</b><br>
+      • <b>Ủng hộ:</b> Mạng xã hội là nơi có thể làm quen được nhiều bạn tốt, giúp đỡ nhau được những khi cần thiết rất nhanh chóng và thuận tiện.<br>
+      • <b>Phản đối:</b> Mạng xã hội là thế giới ảo nên con người trên đó cũng là ảo và không bao giờ tìm được bạn tốt.<br>
+      <b>Giáo viên kết luận:</b> Cả hai ý đều một chiều. Mạng xã hội có lợi ích nhưng <b>vẫn có nguy hiểm</b> (bị nói xấu, đe doạ như tình huống 1; người lạ giả danh làm quen). Vì vậy cần: không chia sẻ thông tin cá nhân với người lạ; không đi gặp người chỉ quen trên mạng; báo ngay cho người lớn khi bị đe doạ, quấy rối.
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">4</span>Giao nhiệm vụ chuẩn bị sản phẩm (cho tiết 9) <span class="lbl-src sgk">HĐ4</span></div>
+    <p style="margin-top:0">Mỗi nhóm chọn một dạng sản phẩm hướng dẫn cách tự bảo vệ trước các tình huống nguy hiểm: <b>áp phích, video clip, tiểu phẩm,...</b></p>
+    <div class="choices" id="t8-prod"></div>
+    <div class="grid g2">
+      <div><label class="lbl">Tình huống nguy hiểm nhóm chọn</label><textarea data-save="t8_sp1"></textarea></div>
+      <div><label class="lbl">Thông điệp chính / cách tự bảo vệ</label><textarea data-save="t8_sp2"></textarea></div>
+    </div>
+    <div class="safety">⚠️ Tiểu phẩm, video chỉ thể hiện <b>cách xử lí an toàn</b>. Không diễn cảnh đánh nhau, không quay ở nơi nguy hiểm, không tiếp xúc người lạ để làm sản phẩm.</div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ</div>
+    Với mỗi tình huống nguy hiểm, hãy tự hỏi: <b>Làm sao để mình an toàn ngay lúc này? Mình cần báo cho ai?</b> Trên mạng xã hội cũng cần cẩn trọng như ngoài đời.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Nhóm em đưa ra được cách xử lí an toàn cho ít nhất 3 trong 4 tình huống và nêu được lập luận trong phần tranh biện.
+  </div>
+</section>
+
+<!-- ================= TIẾT 9 ================= -->
+<section class="page" data-page="t9">
+  <h2 tabindex="-1"><span class="tiet-tag">Tiết 9</span>Ôn tập, tự đánh giá và cam kết</h2>
+  <p class="src">SGK tr. 24 · Hoạt động 4 (giới thiệu sản phẩm) · Đánh giá Chủ đề 3</p>
+  <div class="goal"><b>Mục tiêu:</b> Giới thiệu sản phẩm nhóm; xử lí tình huống tổng hợp; tự đánh giá theo tiêu chí SGK và cam kết vận dụng.</div>
+
+  <div class="block">
+    <div class="bh"><span class="n">1</span>Giới thiệu sản phẩm <span class="lbl-src sgk">HĐ4</span></div>
+    <p style="margin-top:0">Các nhóm lần lượt giới thiệu áp phích / video clip / tiểu phẩm. Cả lớp nhận xét theo tiêu chí:</p>
+    <div class="table-wrap"><table class="tbl stack" id="t9-peer"><thead><tr><th>Tiêu chí</th><th class="c">Tốt</th><th class="c">Cần cố gắng</th></tr></thead><tbody></tbody></table></div>
+    <label class="lbl">Điều em học được từ sản phẩm của các nhóm:</label>
+    <textarea data-save="t9_sp"></textarea>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">2</span>Ôn tập: Trắc nghiệm tổng hợp</div>
+    <p style="margin-top:0">Câu 8–10 là <span class="lbl-src vd">Tình huống vận dụng</span>.</p>
+    <div id="t9-quiz"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">3</span>Tự đánh giá Chủ đề 3 <span class="lbl-src sgk">SGK tr. 24</span></div>
+    <div class="table-wrap"><table class="tbl stack" id="t9-self"><thead><tr><th>Tiêu chí</th><th class="c">Đạt</th><th class="c">Chưa đạt</th></tr></thead><tbody></tbody></table></div>
+    <button class="btn" type="button" id="t9-self-sum">Xem kết quả</button>
+    <div class="fb" id="t9-self-fb"></div>
+  </div>
+
+  <div class="block">
+    <div class="bh"><span class="n">4</span>Cam kết vận dụng</div>
+    <label class="lbl">🧗 Một khó khăn em sẽ tiếp tục vượt qua và cách em làm:</label>
+    <textarea data-save="t9_ck1"></textarea>
+    <label class="lbl">🛡️ Một việc em sẽ làm để giữ an toàn cho bản thân:</label>
+    <textarea data-save="t9_ck2"></textarea>
+    <label class="lbl">🤝 Người em sẽ tìm đến khi gặp khó khăn hoặc nguy hiểm:</label>
+    <textarea data-save="t9_ck3"></textarea>
+    <button class="btn" type="button" id="t9-ck">Gửi lời cam kết của em</button>
+    <div class="fb" id="t9-ck-fb"></div>
+    <div class="store-note">💾 Lời cam kết chỉ lưu trên thiết bị đang sử dụng, không tự gửi cho giáo viên. Em chép vào vở hoặc cho thầy cô xem màn hình.</div>
+  </div>
+
+  <div class="block remember">
+    <div class="bh">📝 Ghi nhớ chủ đề</div>
+    <b>Vượt qua khó khăn:</b> nhận ra khó khăn → tìm nguyên nhân → lập và thực hiện kế hoạch → suy nghĩ tích cực, kiên trì → tìm sự hỗ trợ → điều chỉnh khi cần.<br>
+    <b>Tự bảo vệ:</b> nhận ra dấu hiệu nguy hiểm → bình tĩnh → rời khỏi nguy hiểm, đến chỗ đông người → báo ngay người lớn đáng tin cậy.
+  </div>
+  <div class="block assess">
+    <div class="bh">✅ Đánh giá cuối tiết</div>
+    Em làm bài ôn tập, hoàn thành bảng tự đánh giá 5 tiêu chí và viết lời cam kết.
+  </div>
+</section>
+
+    </main>
+
+    <footer class="pager no-print">
+      <button type="button" id="prevBtn">◀ Trang trước</button>
+      <div class="pos" id="pos"></div>
+      <button type="button" id="nextBtn" class="next">Trang sau ▶</button>
+    </footer>
+  </div>
+</div>
+
 <script>
-(function(){'use strict';
-var pages=[
-{id:'tiet1',group:'Phần 1 · Vượt qua khó khăn',title:'Khởi động chủ đề'},
-{id:'tiet2',group:'Phần 1 · Vượt qua khó khăn',title:'Nhận diện khó khăn và cách ứng phó'},
-{id:'tiet3',group:'Phần 1 · Vượt qua khó khăn',title:'Lập kế hoạch vượt qua khó khăn'},
-{id:'tiet4',group:'Phần 1 · Vượt qua khó khăn',title:'Thực hiện và chia sẻ'},
-{id:'tiet5',group:'Phần 2 · Tự bảo vệ',title:'Nhận diện tình huống nguy hiểm'},
-{id:'tiet6',group:'Phần 2 · Tự bảo vệ',title:'Cách tự bảo vệ'},
-{id:'tiet7',group:'Phần 2 · Tự bảo vệ',title:'Luyện tập tình huống'},
-{id:'tiet8',group:'Phần 2 · Tự bảo vệ',title:'Thiết kế sản phẩm tuyên truyền'},
-{id:'tiet9',group:'Đánh giá chủ đề',title:'Ôn tập và tự đánh giá'}];
-var key='hdt7_chude3_v1',data={};try{data=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){}
-function save(){try{localStorage.setItem(key,JSON.stringify(data))}catch(e){}}
-function $(s,r){return(r||document).querySelector(s)}function all(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
-var toc=$('#toc'),last='',current=0,done=Array.isArray(data.done)?data.done:[];
-pages.forEach(function(p,i){if(p.group!==last){var g=document.createElement('div');g.className='group';g.textContent=p.group;toc.appendChild(g);last=p.group}var b=document.createElement('button');b.type='button';b.className='item';b.dataset.i=i;b.innerHTML='<span class="num">'+(i+1)+'</span><span>'+p.title+'</span><span class="done-mark">✓</span>';b.addEventListener('click',function(){go(i);closeMenu()});toc.appendChild(b)});
-function update(){all('.item').forEach(function(b,i){b.classList.toggle('active',i===current);b.classList.toggle('done',done.indexOf(i)>=0)});$('#progText').textContent=done.length+'/9 tiết';$('#progBar').style.width=(done.length/9*100)+'%'}
-function go(i){if(i<0||i>=pages.length)return;current=i;pages.forEach(function(p,j){var el=$('[data-page="'+p.id+'"]');if(el)el.classList.toggle('show',j===i)});$('#crumb').textContent=pages[i].group;$('#ptitle').textContent='Tiết '+(i+1)+'/9 · '+pages[i].title;$('#pos').textContent='Tiết '+(i+1)+'/9 · Dùng phím ← → để chuyển tiết';$('#prev').disabled=i===0;$('#next').disabled=i===8;update();data.current=i;save();try{history.replaceState(null,'','#'+pages[i].id)}catch(e){}window.scrollTo(0,0)}
-$('#prev').onclick=function(){go(current-1)};$('#next').onclick=function(){go(current+1)};document.addEventListener('keydown',function(e){if(['INPUT','TEXTAREA'].indexOf((e.target.tagName||''))>=0)return;if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1)});
-function closeMenu(){document.body.classList.remove('nav-open');$('#menu').setAttribute('aria-expanded','false')}$('#menu').onclick=function(){var v=document.body.classList.toggle('nav-open');this.setAttribute('aria-expanded',v?'true':'false')};$('#overlay').onclick=closeMenu;
-all('[data-save]').forEach(function(el){var k=el.dataset.save;if(el.type==='radio'){el.checked=!!data[k]}else if(el.type==='checkbox'){el.checked=!!data[k]}else if(data[k]!=null)el.value=data[k];el.addEventListener('input',function(){if(el.type==='radio'&&!el.checked)return;data[k]=el.type==='checkbox'||el.type==='radio'?el.checked:el.value;save()});el.addEventListener('change',function(){if(el.type==='radio'&&!el.checked)return;data[k]=el.type==='checkbox'||el.type==='radio'?el.checked:el.value;save()})});
-document.addEventListener('click',function(e){var h=e.target.closest('.hintbtn');if(h){var box=document.getElementById(h.dataset.hint);if(!box)return;var show=box.hidden;box.hidden=!show;h.setAttribute('aria-expanded',show?'true':'false');h.textContent=show?'🙈 Ẩn gợi ý':'💡 Xem gợi ý';return}var c=e.target.closest('.opt');if(c){var set=c.closest('[data-choice]');if(!set)return;all('.opt',set).forEach(function(x){x.classList.remove('correct','incorrect')});var fb=$('[data-feedback="'+set.dataset.choice+'"]');if(c.dataset.good==='1'){c.classList.add('correct');fb.textContent='✓ Đây là hướng xử lí phù hợp. Hãy giải thích thêm vì sao.';fb.className='feedback ok'}else if(set.dataset.choice!=='product'){c.classList.add('incorrect');fb.textContent='Em thử cân nhắc mức độ an toàn và việc tìm kiếm hỗ trợ.';fb.className='feedback no'}else{c.classList.add('correct');fb.textContent='Đã chọn. Nhóm có thể ghi ý tưởng và phân công thực hiện.';fb.className='feedback ok'};return}var doneBtn=e.target.closest('.complete');if(doneBtn){if(done.indexOf(current)<0)done.push(current);data.done=done;save();update();doneBtn.textContent='✓ Đã hoàn thành tiết này'}});
-$('#reset').onclick=function(){if(!confirm('Đặt lại tiến độ hoàn thành 9 tiết?'))return;done=[];data.done=[];save();update()};$('#clear').onclick=function(){if(!confirm('Xóa các câu trả lời đã lưu trên thiết bị này?'))return;var d=done;data={done:d,current:current};save();location.reload()};
-var scale=Number(data.scale)||1;function apply(){document.documentElement.style.setProperty('--scale',scale);data.scale=scale;save()}$('#larger').onclick=function(){scale=Math.min(1.35,+(scale+.08).toFixed(2));apply()};$('#smaller').onclick=function(){scale=Math.max(.85,+(scale-.08).toFixed(2));apply()};apply();$('#full').onclick=function(){if(!document.fullscreenElement){document.documentElement.requestFullscreen?.()}else{document.exitFullscreen?.()}};
-var ix=Number(data.current)||0;var hash=location.hash.slice(1);var hi=pages.findIndex(function(p){return p.id===hash});if(hi>=0)ix=hi;go(ix);
+(function(){
+"use strict";
+
+var PAGES = [
+  {id:"tong-quan", group:"Chủ đề 3", title:"Tổng quan chủ đề", short:"Tổng quan"},
+  {id:"t1", group:"nd1", title:"Khởi động chủ đề – Nhận diện khó khăn", n:1},
+  {id:"t2", group:"nd1", title:"Cách vượt qua khó khăn", n:2},
+  {id:"t3", group:"nd1", title:"Tìm người và nguồn hỗ trợ", n:3},
+  {id:"t4", group:"nd1", title:"Lập kế hoạch vượt qua khó khăn", n:4},
+  {id:"t5", group:"nd1", title:"Thực hiện, chia sẻ, điều chỉnh", n:5},
+  {id:"t6", group:"nd2", title:"Nhận diện tình huống nguy hiểm", n:6},
+  {id:"t7", group:"nd2", title:"Cách tự bảo vệ", n:7},
+  {id:"t8", group:"nd2", title:"Rèn luyện kĩ năng tự bảo vệ", n:8},
+  {id:"t9", group:"nd2", title:"Ôn tập, tự đánh giá, cam kết", n:9}
+];
+var GROUPS = {
+  "Chủ đề 3": {label:"Chủ đề 3", sub:"Trách nhiệm với bản thân"},
+  "nd1": {label:"Nội dung 1", sub:"Vượt qua khó khăn (tiết 1–5)"},
+  "nd2": {label:"Nội dung 2", sub:"Tự bảo vệ trong tình huống nguy hiểm (tiết 6–9)"}
+};
+var TIET = PAGES.filter(function(p){ return p.n; });
+
+/* ---------- Lưu trữ ---------- */
+var KEY = "hdtn7_cd3_v1", store = {};
+try { store = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ store = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch(e){} }
+function get(k, d){ return (k in store) ? store[k] : d; }
+function set(k, v){ store[k] = v; save(); }
+function $(s, r){ return (r||document).querySelector(s); }
+function $all(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+function el(tag, attrs, html){ var e = document.createElement(tag); if (attrs) for (var k in attrs){ if (k==="class") e.className = attrs[k]; else e.setAttribute(k, attrs[k]); } if (html != null) e.innerHTML = html; return e; }
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function safe(name, fn){ try { fn(); } catch(err){ if (window.console) console.error("[Bài giảng] Lỗi ở phần " + name, err); } }
+
+/* ---------- Điều hướng ---------- */
+var current = 0;
+var done = get("_done", []); if (!Array.isArray(done)) done = [];
+var sections = {};
+$all("section.page").forEach(function(s){ sections[s.getAttribute("data-page")] = s; });
+
+var toc = $("#toc"), lastG = null;
+PAGES.forEach(function(p, i){
+  if (p.group !== lastG){
+    var g = GROUPS[p.group];
+    toc.appendChild(el("div", {"class":"group", role:"presentation"}, esc(g.label) + "<small>" + esc(g.sub) + "</small>"));
+    lastG = p.group;
+  }
+  var b = el("button", {"class":"item", type:"button"},
+    '<span class="num">' + (p.n ? p.n : "★") + '</span><span>' + (p.n ? "Tiết " + p.n + ". " : "") + esc(p.n ? p.title : p.short) + '</span><span class="mark" aria-label="đã hoàn thành">✔</span>');
+  b.addEventListener("click", function(){ go(i); closeNav(); });
+  toc.appendChild(b);
+});
+var tocItems = $all(".toc button.item");
+
+/* Thanh hoàn thành ở cuối mỗi tiết */
+TIET.forEach(function(p){
+  var sec = sections[p.id]; if (!sec) return;
+  var bar = el("div", {"class":"complete-bar"});
+  bar.innerHTML = '<button type="button" class="complete-btn" data-id="' + p.id + '"></button><span class="cmsg"></span>';
+  sec.appendChild(bar);
+  bar.querySelector("button").addEventListener("click", function(){
+    var k = done.indexOf(p.id);
+    if (k >= 0) done.splice(k, 1); else done.push(p.id);
+    set("_done", done); refresh();
+  });
+});
+
+function refresh(){
+  var n = TIET.filter(function(p){ return done.indexOf(p.id) >= 0; }).length;
+  $("#progText").textContent = n + "/" + TIET.length + " tiết";
+  $("#progBar").style.width = (n / TIET.length * 100) + "%";
+  tocItems.forEach(function(b, i){
+    b.classList.toggle("done", done.indexOf(PAGES[i].id) >= 0);
+    b.classList.toggle("active", i === current);
+    if (i === current) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current");
+  });
+  $all(".complete-btn").forEach(function(b){
+    var id = b.getAttribute("data-id"), on = done.indexOf(id) >= 0, num = id.slice(1);
+    b.classList.toggle("on", on);
+    b.textContent = on ? "↺ Bỏ đánh dấu" : "✔ Đánh dấu hoàn thành Tiết " + num;
+    b.nextElementSibling.textContent = on ? "🎉 Em đã hoàn thành Tiết " + num + "." : "Khi đạt yêu cầu ở phần “Đánh giá cuối tiết”, hãy bấm đánh dấu.";
+  });
+  $all("#map button").forEach(function(b){ b.classList.toggle("done", done.indexOf(b.getAttribute("data-id")) >= 0); });
+}
+
+function go(i, opt){
+  if (i < 0 || i >= PAGES.length) return;
+  current = i; var p = PAGES[i];
+  Object.keys(sections).forEach(function(id){ sections[id].classList.toggle("show", id === p.id); });
+  $("#crumb").textContent = p.n ? (GROUPS[p.group].label + " – " + GROUPS[p.group].sub) : "Chủ đề 3. Trách nhiệm với bản thân";
+  $("#ptitle").textContent = p.n ? ("Tiết " + p.n + ". " + p.title) : "Tổng quan chủ đề";
+  $("#pos").textContent = p.n ? ("Tiết " + p.n + "/9") : "Tổng quan";
+  $("#prevBtn").disabled = i === 0;
+  $("#nextBtn").disabled = i === PAGES.length - 1;
+  set("_cur", i); refresh();
+  if (!opt || !opt.noHash){ try { history.replaceState(null, "", "#" + p.id); } catch(e){} }
+  window.scrollTo(0, 0);
+  var h = sections[p.id] && sections[p.id].querySelector("h2");
+  if (h && !(opt && opt.noFocus)){ try { h.focus({preventScroll:true}); } catch(e){} }
+}
+$("#prevBtn").addEventListener("click", function(){ go(current - 1); });
+$("#nextBtn").addEventListener("click", function(){ go(current + 1); });
+document.addEventListener("keydown", function(e){
+  if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  var t = e.target, tag = t && t.tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+  if (e.key === "ArrowRight"){ e.preventDefault(); go(current + 1); }
+  else if (e.key === "ArrowLeft"){ e.preventDefault(); go(current - 1); }
+  else if (e.key === "Escape") closeNav();
+});
+window.addEventListener("hashchange", function(){
+  var h = location.hash.replace("#",""); PAGES.forEach(function(p, i){ if (p.id === h && i !== current) go(i, {noHash:true}); });
+});
+function closeNav(){ document.body.classList.remove("nav-open"); $("#menuBtn").setAttribute("aria-expanded","false"); }
+$("#menuBtn").addEventListener("click", function(){ var o = document.body.classList.toggle("nav-open"); this.setAttribute("aria-expanded", o ? "true" : "false"); });
+$("#overlay").addEventListener("click", closeNav);
+
+/* Gợi ý / đáp án: ẩn mặc định; bấm hiện, bấm lại ẩn */
+function hintLabel(b, open){
+  var kind = b.getAttribute("data-kind") === "dapan" ? "đáp án" : "gợi ý";
+  if (!b.dataset.closed) b.dataset.closed = b.textContent;
+  return open ? (kind === "đáp án" ? "🙈 Ẩn đáp án" : "🙈 Ẩn gợi ý") : b.dataset.closed;
+}
+document.addEventListener("click", function(e){
+  var b = e.target.closest && e.target.closest(".hint-btn"); if (!b) return;
+  var box = document.getElementById(b.getAttribute("data-hint")); if (!box) return;
+  var open = box.hidden; box.hidden = !open;
+  b.setAttribute("aria-expanded", open ? "true" : "false");
+  b.textContent = hintLabel(b, open);
+});
+function initHints(root){
+  $all(".hint-btn", root).forEach(function(b){
+    var box = document.getElementById(b.getAttribute("data-hint"));
+    if (box) box.hidden = true;
+    b.setAttribute("aria-expanded","false"); b.setAttribute("aria-controls", b.getAttribute("data-hint"));
+    if (!b.dataset.closed) b.dataset.closed = b.textContent;
+  });
+}
+
+/* Cỡ chữ, toàn màn hình */
+var scale = parseFloat(get("_scale", 1)) || 1;
+function applyScale(){ document.documentElement.style.setProperty("--scale", scale); set("_scale", scale); }
+applyScale();
+$("#fontUp").addEventListener("click", function(){ scale = Math.min(1.6, +(scale + .1).toFixed(2)); applyScale(); });
+$("#fontDown").addEventListener("click", function(){ scale = Math.max(.7, +(scale - .1).toFixed(2)); applyScale(); });
+$("#fullBtn").addEventListener("click", function(){
+  try { if (!document.fullscreenElement) document.documentElement.requestFullscreen(); else document.exitFullscreen(); } catch(e){}
+});
+document.addEventListener("fullscreenchange", function(){ $("#fullBtn .fs-lbl").textContent = document.fullscreenElement ? "Thoát toàn màn hình" : "Toàn màn hình"; });
+$("#resetProgress").addEventListener("click", function(){ if (confirm("Đặt lại tiến độ 9 tiết trên thiết bị này?")){ done = []; set("_done", done); refresh(); } });
+$("#clearData").addEventListener("click", function(){
+  if (!confirm("Xoá toàn bộ câu trả lời đã nhập trên thiết bị này? (Tiến độ vẫn giữ)")) return;
+  store = {_done: done, _scale: scale, _cur: current}; save(); location.reload();
+});
+
+/* Bản đồ 9 tiết */
+safe("bản đồ", function(){
+  var m = $("#map");
+  TIET.forEach(function(p){
+    var b = el("button", {type:"button", "data-id":p.id}, '<div class="mt">Tiết ' + p.n + '</div><div>' + esc(p.title) + '</div><div class="ms">' + esc(GROUPS[p.group].label + ": " + GROUPS[p.group].sub.replace(/ \(.*\)/,"")) + '</div>');
+    b.addEventListener("click", function(){ go(PAGES.indexOf(p)); });
+    m.appendChild(b);
+  });
+});
+
+/* ---------- Thành phần dùng chung ---------- */
+function autosave(root){
+  $all("[data-save]", root).forEach(function(f){
+    if (f.dataset.bound) return; f.dataset.bound = "1";
+    var k = "f_" + f.getAttribute("data-save");
+    if (f.type === "checkbox"){ f.checked = !!store[k]; f.addEventListener("change", function(){ set(k, f.checked); }); }
+    else { if (store[k] != null) f.value = store[k]; f.addEventListener("input", function(){ set(k, f.value); }); }
+  });
+}
+/* Chips chọn nhiều (không chấm) */
+function chips(boxId, items, key, onChange){
+  var box = $("#" + boxId), sel = get(key, []);
+  items.forEach(function(t){
+    var b = el("button", {"class":"chip", type:"button", "aria-pressed": sel.indexOf(t) >= 0 ? "true" : "false"}, esc(t));
+    b.addEventListener("click", function(){
+      var k = sel.indexOf(t); if (k >= 0) sel.splice(k,1); else sel.push(t);
+      b.setAttribute("aria-pressed", k >= 0 ? "false" : "true"); set(key, sel); if (onChange) onChange(sel);
+    });
+    box.appendChild(b);
+  });
+  if (onChange) onChange(sel);
+}
+/* Chọn một (không chấm) */
+function single(boxId, items, key, onChange){
+  var box = $("#" + boxId), cur = get(key, null);
+  items.forEach(function(t, i){
+    var b = el("button", {"class":"choice" + (cur === i ? " sel" : ""), type:"button"}, esc(t));
+    b.addEventListener("click", function(){ cur = i; set(key, i); $all(".choice", box).forEach(function(x, j){ x.classList.toggle("sel", j === i); }); if (onChange) onChange(i); });
+    box.appendChild(b);
+  });
+  if (onChange && cur !== null) onChange(cur);
+}
+/* Phân loại: mỗi dòng chọn 1 nhãn; phản hồi nhẹ nhàng */
+function classify(boxId, opts, items, key){
+  var box = $("#" + boxId);
+  items.forEach(function(it, i){
+    var row = el("div", {"class":"row-item"});
+    row.innerHTML = '<div>' + (i+1) + '. ' + esc(it.t) + '</div><div class="choices"></div><div class="fb"></div>';
+    var cb = row.querySelector(".choices"), fb = row.querySelector(".fb");
+    opts.forEach(function(o){
+      var b = el("button", {"class":"choice", type:"button", "data-v":o.v}, esc(o.label));
+      b.addEventListener("click", function(){ set(key + i, o.v); show(o.v); });
+      cb.appendChild(b);
+    });
+    function show(v){
+      $all(".choice", cb).forEach(function(b){ b.classList.remove("good","warn","sel"); });
+      var b = cb.querySelector('[data-v="' + v + '"]'); if (!b) return;
+      if (it.a.indexOf(v) >= 0){ b.classList.add("good"); fb.className = "fb ok"; fb.textContent = "✔ Hợp lí. " + it.e; }
+      else { b.classList.add("warn"); fb.className = "fb soft"; fb.textContent = "🤔 Mình cùng nghĩ thêm nhé: " + it.e; }
+    }
+    var p = get(key + i, null); if (p) show(p);
+    box.appendChild(row);
+  });
+  var r = el("button", {"class":"btn ghost", type:"button"}, "↺ Làm lại");
+  r.addEventListener("click", function(){
+    items.forEach(function(_, i){ delete store[key + i]; }); save();
+    $all(".row-item", box).forEach(function(row){ $all(".choice", row).forEach(function(b){ b.classList.remove("good","warn","sel"); }); var f = row.querySelector(".fb"); f.textContent = ""; f.className = "fb"; });
+  });
+  box.appendChild(r);
+}
+/* Trắc nghiệm: phản hồi từng câu, tính điểm, làm lại */
+function mcq(boxId, qs, key){
+  var box = $("#" + boxId), ans = get(key, {});
+  var list = el("div"), foot = el("div", {style:"display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin-top:.4rem"});
+  var score = el("span", {"class":"score"}), retry = el("button", {"class":"btn", type:"button"}, "↺ Làm lại");
+  foot.appendChild(score); foot.appendChild(retry); box.appendChild(list); box.appendChild(foot);
+  function upd(){
+    var s = 0, n = Object.keys(ans).length;
+    Object.keys(ans).forEach(function(k){ if (ans[k] === qs[k].a) s++; });
+    score.textContent = "Đúng " + s + "/" + qs.length + (n < qs.length ? " · đã làm " + n + "/" + qs.length + " câu" : " · Hoàn thành!");
+  }
+  function render(){
+    list.innerHTML = "";
+    qs.forEach(function(q, qi){
+      var d = el("div", {"class":"q"});
+      d.innerHTML = (q.ctx ? '<div class="situ" style="margin-top:0">' + q.ctx + '</div>' : '') + '<div class="qt">Câu ' + (qi+1) + '. ' + esc(q.q) + '</div><div class="opts"></div><div class="fb"></div>';
+      var o = d.querySelector(".opts"), fb = d.querySelector(".fb");
+      q.o.forEach(function(t, oi){
+        var b = el("button", {"class":"opt", type:"button"}, String.fromCharCode(65+oi) + ". " + esc(t));
+        b.addEventListener("click", function(){ ans[qi] = oi; set(key, ans); paint(); upd(); });
+        o.appendChild(b);
+      });
+      function paint(){
+        var c = ans[qi]; if (c == null) return;
+        $all(".opt", o).forEach(function(b, oi){ b.disabled = true; b.classList.toggle("good", oi === q.a); b.classList.toggle("warn", oi === c && c !== q.a); });
+        if (c === q.a){ fb.className = "fb ok"; fb.textContent = "✔ Chính xác! " + q.e; }
+        else { fb.className = "fb soft"; fb.textContent = "🤔 Chưa phải cách tốt nhất. Đáp án: " + String.fromCharCode(65+q.a) + ". " + q.e; }
+      }
+      paint(); list.appendChild(d);
+    });
+    upd();
+  }
+  retry.addEventListener("click", function(){ ans = {}; set(key, ans); render(); });
+  render();
+}
+
+/* ---------- Nội dung tương tác từng tiết ---------- */
+safe("tiết 1", function(){
+  var cnt = function(){ var n = get("t1a", []).length + get("t1b", []).length; $("#t1-chips-fb").textContent = n ? ("Em đã chọn " + n + " khó khăn. Ai cũng có khó khăn; nhận ra được là em đã bắt đầu vượt qua rồi!") : ""; };
+  chips("t1-chips-a", ["Có môn học thấy khó","Chưa tập trung khi học","Ngại phát biểu","Hay quên làm bài","Giao tiếp tiếng Anh chưa tự tin"], "t1a", cnt);
+  chips("t1-chips-b", ["Làm quen bạn mới","Sắp xếp thời gian","Kiềm chế khi tức giận","Dùng điện thoại, chơi trò chơi điện tử quá nhiều","Phụ giúp việc nhà"], "t1b", cnt);
+  classify("t1-ts", [{v:"d",label:"Đúng"},{v:"s",label:"Sai"}], [
+    {t:"Chỉ những bạn học chưa tốt mới gặp khó khăn.", a:["s"], e:"Ai cũng có thể gặp khó khăn, kể cả người học giỏi."},
+    {t:"Nhận ra khó khăn của mình là bước đầu để vượt qua nó.", a:["d"], e:"Có biết mình gặp khó khăn gì thì mới tìm được cách vượt qua."},
+    {t:"Gặp khó khăn thì nên giấu, không cho ai biết.", a:["s"], e:"Chia sẻ với người tin cậy giúp em có thêm sự hỗ trợ."},
+    {t:"Tấm gương vượt khó có thể ở ngay trong lớp, trường hay địa phương em.", a:["d"], e:"SGK gợi ý sưu tầm tấm gương vượt khó ở lớp, trường, địa phương."}
+  ], "t1ts_");
+});
+
+safe("tiết 2", function(){
+  classify("t2-cope", [{v:"p",label:"👍 Phù hợp"},{v:"c",label:"✋ Chưa phù hợp"}], [
+    {t:"Tìm xem mình chưa hiểu phần nào, vì sao chưa hiểu.", a:["p"], e:"Xác định nguyên nhân là bước đầu trong cách của bạn Minh."},
+    {t:"Bỏ qua, không học môn đó nữa.", a:["c"], e:"Né tránh làm khó khăn lớn dần, kết quả học tập sẽ giảm."},
+    {t:"Chép bài của bạn cho nhanh.", a:["c"], e:"Cách này không trung thực và em vẫn chưa hiểu bài."},
+    {t:"Hỏi thầy cô hoặc bạn học tốt hơn.", a:["p"], e:"Đó là tìm kiếm sự hỗ trợ."},
+    {t:"Tự nhủ: “Mình không bao giờ học được môn này.”", a:["c"], e:"Suy nghĩ tiêu cực làm em mất động lực. Hãy nghĩ: “Mình có thể tiến bộ.”"},
+    {t:"Mỗi ngày luyện một ít bài, theo kế hoạch.", a:["p"], e:"Xây dựng và thực hiện kế hoạch giúp em tiến bộ từng bước."},
+    {t:"Nghĩ tích cực: mình hoàn toàn có thể tiến bộ.", a:["p"], e:"Suy nghĩ tích cực giúp em kiên trì hơn."}
+  ], "t2cope_");
+});
+
+safe("tiết 3", function(){
+  chips("t3-chips", ["Bố mẹ","Ông bà","Anh chị","Thầy cô chủ nhiệm","Thầy cô bộ môn","Bạn bè","Tự tìm trong sách, tài liệu"], "t3c", function(s){
+    $("#t3-chips-fb").textContent = s.length ? ("Em có " + s.length + " nguồn hỗ trợ. Càng có nhiều người tin cậy, em càng vững vàng hơn.") : "";
+  });
+  var opts = [{v:"gd",label:"👨‍👩‍👧 Gia đình"},{v:"tc",label:"👩‍🏫 Thầy cô"},{v:"bb",label:"🧑‍🤝‍🧑 Bạn bè"},{v:"pt",label:"💻 Phương tiện, tài liệu"}];
+  classify("t3-match", opts, [
+    {t:"Em chưa hiểu cách giải một dạng bài Toán.", a:["tc","bb"], e:"Thầy cô bộ môn hoặc bạn học tốt có thể giảng lại cho em."},
+    {t:"Em muốn luyện phát âm tiếng Anh mỗi tối.", a:["pt","tc"], e:"SGK gợi ý dùng máy tính hoặc điện thoại có kết nối internet; thầy cô có thể chỉ cho em tài liệu phù hợp."},
+    {t:"Em bị một bạn nói xấu, đe doạ trên mạng.", a:["gd","tc"], e:"Việc này cần người lớn đáng tin cậy như bố mẹ, thầy cô chủ nhiệm giúp đỡ kịp thời."},
+    {t:"Em hay mải chơi trò chơi điện tử, quên làm bài.", a:["gd"], e:"Gia đình có thể cùng em đặt giờ chơi và nhắc nhở em."},
+    {t:"Em ngại phát biểu trước lớp.", a:["bb","tc"], e:"Bạn bè động viên, thầy cô tạo cơ hội để em tập nói dần."}
+  ], "t3m_");
+});
+
+safe("tiết 4", function(){
+  var steps = [
+    "Xác định khó khăn của bản thân cần vượt qua",
+    "Chọn biện pháp vượt qua khó khăn",
+    "Xác định thời gian thực hiện",
+    "Xác định người / phương tiện hỗ trợ (nếu cần)",
+    "Dự kiến kết quả",
+    "Thực hiện kế hoạch, lưu lại kết quả",
+    "Chia sẻ kết quả và điều chỉnh"
+  ];
+  var mixOrder = [3,0,5,2,6,1,4];
+  var seq = get("t4seq", []);
+  var pool = $("#t4-pool"), sq = $("#t4-seq"), fb = $("#t4-fb");
+  function draw(){
+    pool.innerHTML = ""; sq.innerHTML = "";
+    mixOrder.forEach(function(i){
+      if (seq.indexOf(i) >= 0) return;
+      var b = el("button", {"class":"order-btn", type:"button"}, esc(steps[i]));
+      b.addEventListener("click", function(){ seq.push(i); set("t4seq", seq); fb.textContent = ""; draw(); });
+      pool.appendChild(b);
+    });
+    seq.forEach(function(i, k){
+      var b = el("button", {"class":"order-btn", type:"button", title:"Bấm để bỏ ra"}, "<b>" + (k+1) + ".</b>" + esc(steps[i]));
+      b.addEventListener("click", function(){ seq.splice(k, 1); set("t4seq", seq); fb.textContent = ""; draw(); });
+      sq.appendChild(b);
+    });
+    if (!seq.length) sq.innerHTML = '<span style="color:var(--muted)">Bấm các bước ở cột bên trái…</span>';
+  }
+  $("#t4-check").addEventListener("click", function(){
+    if (seq.length < steps.length){ fb.className = "fb info"; fb.textContent = "Em hãy xếp đủ " + steps.length + " bước rồi kiểm tra."; return; }
+    var right = 0; seq.forEach(function(v, k){ if (v === k || (k === 2 && v === 3) || (k === 3 && v === 2)) right++; });
+    if (right === steps.length){ fb.className = "fb ok"; fb.textContent = "✔ Hợp lí! Các bước 1–5 theo thứ tự các cột trong bảng kế hoạch SGK (bước 3 và 4 có thể đổi chỗ), sau đó thực hiện, lưu kết quả và chia sẻ."; }
+    else { fb.className = "fb soft"; fb.textContent = "🤔 Có " + right + "/" + steps.length + " bước đúng vị trí. Gợi ý: bắt đầu từ việc xác định khó khăn, rồi đi theo các cột trong bảng kế hoạch SGK."; }
+  });
+  $("#t4-reset").addEventListener("click", function(){ seq = []; set("t4seq", seq); fb.textContent = ""; draw(); });
+  draw();
+
+  single("t4-dur", ["Trong 1 tuần","Trong 1 tháng"], "t4dur");
+  var cols = ["Khó khăn","Biện pháp","Thời gian","Người / phương tiện hỗ trợ","Kết quả dự kiến"];
+  var tb = $("#t4-plan tbody");
+  for (var r = 0; r < 3; r++){
+    var tr = el("tr");
+    cols.forEach(function(c, j){ tr.innerHTML += '<td data-label="' + c + '"><textarea rows="2" data-save="t4p_' + r + '_' + j + '" aria-label="' + c + ' – dòng ' + (r+1) + '"></textarea></td>'; });
+    tb.appendChild(tr);
+  }
+  autosave(tb);
+  $("#t4-plan-check").addEventListener("click", function(){
+    var full = 0, partial = 0;
+    for (var r = 0; r < 3; r++){
+      var filled = 0; for (var j = 0; j < 5; j++){ if ((get("f_t4p_" + r + "_" + j, "") || "").trim()) filled++; }
+      if (filled === 5) full++; else if (filled > 0) partial++;
+    }
+    var f = $("#t4-plan-fb");
+    if (full){ f.className = "fb ok"; f.textContent = "✔ Em đã có " + full + " dòng kế hoạch đủ 5 cột." + (partial ? " Còn " + partial + " dòng chưa đủ, em bổ sung thêm nhé." : " Hãy chép vào vở và bắt đầu thực hiện!"); }
+    else { f.className = "fb info"; f.textContent = partial ? "Kế hoạch còn thiếu cột. Hãy điền đủ 5 cột cho ít nhất 1 dòng." : "Em chưa ghi kế hoạch. Hãy bắt đầu từ cột “Khó khăn”."; }
+  });
+});
+
+safe("tiết 5", function(){
+  single("t5-feel", ["😊 Tự tin hơn","🙂 Đang tiến bộ","😐 Còn khó","😟 Muốn bỏ cuộc"], "t5feel", function(i){
+    var m = ["Thật tuyệt! Hãy chia sẻ bí quyết của em với các bạn.","Em đang đi đúng hướng, hãy tiếp tục kiên trì.","Bình thường thôi! Mình cùng xem nên điều chỉnh kế hoạch thế nào nhé.","Cảm ơn em đã chia sẻ thật lòng. Hãy thử chia nhỏ việc và nhờ người tin cậy hỗ trợ — em không phải cố gắng một mình."];
+    $("#t5-feel-fb").textContent = m[i];
+  });
+  var tb = $("#t5-log tbody");
+  for (var d = 1; d <= 7; d++){
+    var tr = el("tr");
+    tr.innerHTML = '<td class="head" data-label="">Ngày ' + d + '</td><td class="c" data-label="Đã thực hiện"><input type="checkbox" data-save="t5log_' + d + '" aria-label="Ngày ' + d + ' đã thực hiện"></td><td data-label="Ghi chú"><input type="text" data-save="t5note_' + d + '" aria-label="Ghi chú ngày ' + d + '"></td>';
+    tb.appendChild(tr);
+  }
+  autosave(tb);
+  function cnt(){ var n = 0; for (var d = 1; d <= 7; d++) if (get("f_t5log_" + d, false)) n++; $("#t5-log-fb").textContent = "Em đã thực hiện " + n + "/7 ngày." + (n >= 5 ? " Rất kiên trì! 👏" : n ? " Cố lên nhé!" : ""); }
+  $all("input[type=checkbox]", tb).forEach(function(c){ c.addEventListener("change", function(){ setTimeout(cnt, 0); }); });
+  cnt();
+  classify("t5-ts", [{v:"d",label:"Đúng"},{v:"s",label:"Sai"}], [
+    {t:"Nhờ người khác giúp đỡ là thể hiện mình yếu kém.", a:["s"], e:"Tìm kiếm sự hỗ trợ là một cách vượt qua khó khăn được SGK nêu."},
+    {t:"Khi kế hoạch chưa hiệu quả, em có thể điều chỉnh.", a:["d"], e:"Điều chỉnh giúp kế hoạch phù hợp hơn với em."},
+    {t:"Lần đầu chưa thành công thì nên bỏ cuộc.", a:["s"], e:"Vượt qua khó khăn cần kiên trì, thử lại và điều chỉnh."},
+    {t:"Lưu lại kết quả bằng hình ảnh, bài viết, sản phẩm giúp em thấy mình tiến bộ.", a:["d"], e:"SGK yêu cầu lưu lại kết quả thực hiện kế hoạch."}
+  ], "t5ts_");
+});
+
+safe("tiết 6", function(){
+  classify("t6-sort", [{v:"at",label:"🟢 An toàn"},{v:"ng",label:"🔴 Có nguy cơ"}], [
+    {t:"Một người lạ nhắn tin trên mạng, xin ảnh và địa chỉ nhà em.", a:["ng"], e:"Không cung cấp thông tin cá nhân cho người lạ; báo cho bố mẹ."},
+    {t:"Đi học về cùng bạn theo con đường quen thuộc.", a:["at"], e:"Đi cùng bạn, đường quen giúp em an toàn hơn."},
+    {t:"Bị một nhóm bạn chặn đường, đe doạ ở cổng trường.", a:["ng"], e:"Đây là bắt nạt; cần báo ngay thầy cô, người thân."},
+    {t:"Nhận lời đi chơi một mình với người chỉ quen qua mạng.", a:["ng"], e:"Người quen qua mạng có thể không như họ giới thiệu; không đi gặp khi chưa có bố mẹ biết và đi cùng."},
+    {t:"Báo cho bố mẹ biết em đi đâu, khi nào về.", a:["at"], e:"Người thân biết em ở đâu sẽ kịp thời hỗ trợ khi cần."},
+    {t:"Đi qua đoạn đường vắng, cây cối rậm rạp lúc trời tối một mình.", a:["ng"], e:"Nên đi đường đông người, có người đi cùng; như tình huống 3, 4 trong SGK."},
+    {t:"Chơi trò chơi điện tử đến khuya nhiều ngày liền.", a:["ng"], e:"Ảnh hưởng sức khoẻ và học tập (SGK định hướng tìm hiểu vấn đề nghiện trò chơi điện tử)."}
+  ], "t6s_");
+});
+
+safe("tiết 7", function(){
+  mcq("t7-mcq", [
+    {ctx:"<b>Tranh 1 (SGK):</b> Em bị hai bạn chặn lại, nói “Cấm đi đường này!”.", q:"Cách xử lí an toàn nhất là:", o:["Lao vào đánh lại cho bằng được.","Bình tĩnh rời đi, đến chỗ có thầy cô, bạn bè và kể lại cho thầy cô, người thân.","Im lặng chịu đựng, không kể với ai.","Rủ thêm bạn để hôm sau đánh trả."], a:1, e:"Giữ bình tĩnh, rời khỏi nguy cơ và báo người lớn tin cậy để được bảo vệ."},
+    {ctx:"<b>Tranh 2 (SGK):</b> Em đi xe đạp, thấy một người lạ đi xe máy cứ bám theo.", q:"Em nên:", o:["Dừng lại hỏi người đó muốn gì.","Rẽ vào đường vắng để cắt đuôi.","Đi về phía đông người (cửa hàng, nhà dân, trường học), báo ngay cho người thân.","Đạp thật nhanh vượt đèn đỏ."], a:2, e:"Đến chỗ đông người giúp em an toàn hơn; báo ngay để được hỗ trợ. Không vào đường vắng, không vi phạm luật giao thông."},
+    {q:"Nếu có nguy cơ bị xâm hại, theo SGK em cần:", o:["Giữ bí mật vì sợ bị trách mắng.","Chạy đến chỗ đông người; báo ngay với người thân, người có trách nhiệm hoặc gọi 111.","Tự giải quyết một mình.","Đợi xem chuyện gì xảy ra."], a:1, e:"Đây là gợi ý trong SGK trang 23. Em không có lỗi; hãy nói ngay với người lớn tin cậy."}
+  ], "t7q");
+});
+
+safe("tiết 8", function(){
+  var cases = [
+    {id:"c1", title:"Tình huống 1", text:"Buổi trưa hôm đó, Hưng đang cầm trên tay hộp cơm thì bị Huy va phải làm hộp cơm bị rơi xuống đất. Mặc dù Huy đã xin lỗi nhưng Hưng vẫn tức giận. Vì vậy, Hưng đã nói xấu Huy trên mạng và đưa ra một số lời đe doạ.",
+     q:"Nếu là Huy, cách xử lí phù hợp nhất là:", o:["Lên mạng nói xấu lại Hưng.","Giữ bình tĩnh, không đáp trả; giữ lại bằng chứng (ảnh chụp tin nhắn) và báo ngay cho bố mẹ, thầy cô chủ nhiệm.","Xoá tài khoản rồi im lặng một mình.","Hẹn Hưng ra chỗ vắng để nói chuyện."], a:1,
+     e:"Không đáp trả để tránh căng thẳng; người lớn tin cậy sẽ giúp giải quyết.",
+     hint:"<b>Với Huy:</b> bình tĩnh, không đáp trả, giữ lại bằng chứng, báo bố mẹ, thầy cô; không đi gặp riêng ở nơi vắng.<br><b>Với Hưng:</b> việc nói xấu, đe doạ trên mạng là sai và có thể gây nguy hiểm cho bạn; Hưng cần bình tĩnh, gỡ bài, xin lỗi Huy và học cách kiềm chế cơn giận."},
+    {id:"c2", title:"Tình huống 2", text:"Trên đường đi học về, Toàn đi đến một quãng đường vắng, đột nhiên có 2 người lạ mặt lao ra chặn đường và yêu cầu đưa chiếc xe đạp thể thao mà mẹ mới mua cho.",
+     q:"Toàn nên làm gì?", o:["Chống trả quyết liệt để giữ xe.","Giữ bình tĩnh, không chống cự để bảo vệ bản thân; khi an toàn thì đến chỗ đông người, báo ngay cho bố mẹ và người có trách nhiệm.","Đuổi theo hai người đó.","Giấu chuyện vì sợ mẹ mắng."], a:1,
+     e:"Tính mạng, sức khoẻ quan trọng hơn chiếc xe. Báo ngay để người lớn giải quyết.",
+     hint:"Bình tĩnh, không chống trả khi bị đe doạ; cố nhớ đặc điểm của người lạ; khi đã an toàn thì đến chỗ đông người, báo bố mẹ và người có trách nhiệm (bố mẹ có thể báo công an). Lần sau nên đi cùng bạn, tránh đường vắng."},
+    {id:"c3", title:"Tình huống 3", text:"Hôm chủ nhật, Nhàn sang nhà bác hàng xóm chơi. Lúc về, trời đã gần tối, Nhàn phát hiện có một người đàn ông cứ đi sát ngay sau mình rồi tiến lại gần xin số điện thoại.",
+     q:"Nhàn nên:", o:["Cho số điện thoại để người đó đi chỗ khác.","Không cho số điện thoại; đi nhanh về phía nhà gần nhất hoặc chỗ đông người, gọi người thân; nếu cần thì quay lại nhà bác hàng xóm.","Đứng lại nói chuyện lâu với người đó.","Đi vào đường tắt vắng người cho nhanh về."], a:1,
+     e:"Không cung cấp thông tin cá nhân cho người lạ; đến nơi an toàn và báo người thân.",
+     hint:"Không cho số điện thoại hay thông tin cá nhân; bình tĩnh đi nhanh đến chỗ có người (nhà bác hàng xóm, nhà dân, cửa hàng); gọi hoặc nhờ người lớn báo cho bố mẹ. Lần sau nên về trước khi trời tối hoặc nhờ người thân đón."},
+    {id:"c4", title:"Tình huống 4", text:"Nam và Hoài đang đi trên một con đường nhỏ, hai bên là cây cối rậm rạp thì bất ngờ có một con rắn bò ra.",
+     q:"Hai bạn nên:", o:["Lấy gậy đánh hoặc bắt con rắn.","Giữ bình tĩnh, đứng yên hoặc lùi ra xa từ từ, không trêu chọc, đợi rắn bò đi hoặc đi đường khác; báo người lớn.","Hét lên và chạy loạn vào bụi cây.","Lại gần để chụp ảnh."], a:1,
+     e:"Không trêu chọc, không lại gần; tránh xa và báo người lớn.",
+     hint:"Bình tĩnh, không đến gần, không đánh hay bắt rắn; lùi xa từ từ, chọn đường khác. Nếu chẳng may bị rắn cắn, báo ngay người lớn để được đưa đến cơ sở y tế. Lần sau tránh đi đường cây cối rậm rạp, nhất là khi trời tối."}
+  ];
+  var box = $("#t8-cases");
+  cases.forEach(function(c){
+    var w = el("div", {"class":"q"});
+    w.innerHTML = '<div class="situ" style="margin-top:0"><span class="st">' + c.title + '</span><br>' + esc(c.text) + '</div><div id="t8m-' + c.id + '"></div>' +
+      '<label class="lbl">Ý kiến của nhóm:</label><textarea data-save="t8_' + c.id + '"></textarea>' +
+      '<button class="hint-btn" type="button" data-hint="h-t8-' + c.id + '">💡 Xem gợi ý</button><div class="hint" id="h-t8-' + c.id + '" hidden>' + c.hint + '</div>';
+    box.appendChild(w);
+    mcq("t8m-" + c.id, [{q:c.q, o:c.o, a:c.a, e:c.e}], "t8q_" + c.id);
+  });
+  autosave(box); initHints(box);
+  single("t8-side", ["👍 Ủng hộ","👎 Phản đối"], "t8side");
+  single("t8-prod", ["🖼️ Áp phích","🎬 Video clip","🎭 Tiểu phẩm","✏️ Dạng khác"], "t8prod");
+});
+
+safe("tiết 9", function(){
+  var tb = $("#t9-peer tbody");
+  ["Thông điệp rõ ràng, dễ hiểu","Cách tự bảo vệ đúng, an toàn","Trình bày hấp dẫn, sáng tạo","Các thành viên cùng tham gia"].forEach(function(t, i){
+    var tr = el("tr");
+    tr.innerHTML = '<td class="head" data-label="">' + esc(t) + '</td><td class="c" data-label="Tốt"><input type="radio" name="peer' + i + '" value="t"></td><td class="c" data-label="Cần cố gắng"><input type="radio" name="peer' + i + '" value="c"></td>';
+    tb.appendChild(tr);
+    var v = get("t9peer" + i, "");
+    $all("input", tr).forEach(function(r){ if (r.value === v) r.checked = true; r.addEventListener("change", function(){ set("t9peer" + i, r.value); }); });
+  });
+
+  mcq("t9-quiz", [
+    {q:"Bước đầu tiên để vượt qua một khó khăn là:", o:["Bỏ qua cho đỡ mệt.","Xác định khó khăn và nguyên nhân.","Chờ người khác làm giúp.","Than phiền với mọi người."], a:1, e:"Biết rõ khó khăn và nguyên nhân mới chọn được biện pháp phù hợp."},
+    {q:"Bảng kế hoạch vượt qua khó khăn trong SGK KHÔNG có cột nào?", o:["Biện pháp vượt qua khó khăn","Thời gian","Người / phương tiện hỗ trợ","Điểm số của bạn bè"], a:3, e:"Bảng gồm: khó khăn, biện pháp, thời gian, người/phương tiện hỗ trợ, kết quả dự kiến."},
+    {q:"Suy nghĩ nào giúp em kiên trì vượt khó?", o:["“Mình hoàn toàn có thể tiến bộ.”","“Mình kém, không làm được đâu.”","“Để mai tính.”","“Người khác phải làm giúp mình.”"], a:0, e:"Suy nghĩ tích cực là một cách bạn Minh dùng để vượt qua khó khăn."},
+    {q:"Khi kế hoạch vượt khó chưa hiệu quả, em nên:", o:["Bỏ kế hoạch.","Điều chỉnh kế hoạch và tìm thêm hỗ trợ.","Giấu kết quả.","Làm gấp đôi đến kiệt sức."], a:1, e:"Điều chỉnh và tìm hỗ trợ giúp kế hoạch phù hợp hơn."},
+    {q:"Khi gặp tình huống nguy hiểm, điều đầu tiên cần làm là:", o:["Hoảng sợ, la hét.","Giữ bình tĩnh để tìm cách xử lí.","Đánh trả ngay.","Quay video đăng lên mạng."], a:1, e:"Bình tĩnh giúp em suy nghĩ và chọn cách tự bảo vệ phù hợp."},
+    {q:"Khi gặp nguy hiểm, em nên tìm sự trợ giúp từ ai?", o:["Một người lạ vừa gặp.","Người lớn đáng tin cậy: người thân, thầy cô, người có trách nhiệm.","Không cần nói với ai.","Một người chỉ quen qua mạng."], a:1, e:"Người lớn đáng tin cậy sẽ giúp em kịp thời. SGK cũng gợi ý có thể gọi 111 khi có nguy cơ bị xâm hại."},
+    {q:"Quan niệm “Trên mạng xã hội khó có thể có nguy hiểm gì” là:", o:["Hoàn toàn đúng.","Chưa đúng, vì trên mạng vẫn có thể bị đe doạ, lừa gạt.","Đúng với học sinh lớp 7.","Chỉ sai với người lớn."], a:1, e:"Như tình huống 1 trong SGK, trên mạng cũng có thể bị nói xấu, đe doạ."},
+    {ctx:"Lan được một người lạ trên mạng rủ gặp riêng để tặng quà.", q:"Lan nên:", o:["Đi gặp một mình cho bất ngờ.","Từ chối, không cung cấp thông tin cá nhân và kể cho bố mẹ.","Gửi địa chỉ nhà để người đó mang quà tới.","Rủ thêm một bạn cùng lớp đi gặp."], a:1, e:"Không gặp người chỉ quen qua mạng; báo ngay cho người lớn tin cậy."},
+    {ctx:"Trong giờ ra chơi, Tuấn thấy một bạn liên tục bị nhóm khác trêu chọc, đẩy ngã.", q:"Tuấn nên:", o:["Đứng xem.","Cùng trêu cho vui.","Báo ngay thầy cô hoặc người lớn ở gần.","Quay video đăng mạng."], a:2, e:"Báo người có trách nhiệm là cách giúp bạn an toàn, đồng thời giữ an toàn cho chính mình."},
+    {ctx:"Hà học kém môn Tiếng Anh và cảm thấy rất buồn.", q:"Lời khuyên phù hợp nhất cho Hà là:", o:["Bỏ hẳn môn Tiếng Anh.","Lập kế hoạch luyện tập mỗi ngày, nhờ thầy cô, bạn bè hỗ trợ và kiên trì.","Chép bài của bạn khi kiểm tra.","Chờ đến lớp 8 mới học."], a:1, e:"Lập kế hoạch, tìm hỗ trợ và kiên trì là cách vượt qua khó khăn."}
+  ], "t9q");
+
+  var crit = [
+    "Nêu được ít nhất 3 cách vượt qua khó khăn trong trường hợp cụ thể.",
+    "Thực hiện được ít nhất 1 cách vượt qua khó khăn trong tình huống cụ thể.",
+    "Xác định được ít nhất 3 tình huống nguy hiểm.",
+    "Xác định được ít nhất 3 biện pháp tự bảo vệ trong các tình huống nguy hiểm cụ thể.",
+    "Thực hiện được việc rèn luyện 3 biện pháp tự bảo vệ trong các tình huống nguy hiểm."
+  ];
+  var sb = $("#t9-self tbody");
+  crit.forEach(function(t, i){
+    var tr = el("tr");
+    tr.innerHTML = '<td class="head" data-label="">' + esc(t) + '</td><td class="c" data-label="Đạt"><input type="radio" name="self' + i + '" value="d"></td><td class="c" data-label="Chưa đạt"><input type="radio" name="self' + i + '" value="c"></td>';
+    sb.appendChild(tr);
+    var v = get("t9self" + i, "");
+    $all("input", tr).forEach(function(r){ if (r.value === v) r.checked = true; r.addEventListener("change", function(){ set("t9self" + i, r.value); }); });
+  });
+  $("#t9-self-sum").addEventListener("click", function(){
+    var d = 0, c = 0, n = 0;
+    crit.forEach(function(_, i){ var v = get("t9self" + i, ""); if (v === "d") d++; else if (v === "c") c++; else n++; });
+    var f = $("#t9-self-fb");
+    if (n){ f.className = "fb info"; f.textContent = "Em còn " + n + " tiêu chí chưa tự đánh giá."; return; }
+    if (c === 0){ f.className = "fb ok"; f.textContent = "🎉 Mức độ em đạt được: ĐẠT cả 5 tiêu chí. Hãy tiếp tục duy trì nhé!"; }
+    else { f.className = "fb soft"; f.textContent = "Em đạt " + d + "/5 tiêu chí. Với " + c + " tiêu chí chưa đạt, hãy xem lại tiết học liên quan và nhờ thầy cô, bạn bè hỗ trợ. Mỗi lần cố gắng là một lần tiến bộ!"; }
+  });
+  $("#t9-ck").addEventListener("click", function(){
+    var a = ["t9_ck1","t9_ck2","t9_ck3"].map(function(k){ return (get("f_" + k, "") || "").trim(); });
+    var f = $("#t9-ck-fb");
+    if (a.some(function(x){ return !x; })){ f.className = "fb info"; f.textContent = "Em hãy viết đủ 3 ý của lời cam kết."; return; }
+    f.className = "fb ok"; f.textContent = "✔ Cảm ơn em! Lời cam kết đã được lưu trên thiết bị này. Hãy chép vào vở và thực hiện nhé.";
+  });
+});
+
+/* Khởi tạo chung */
+safe("tự lưu", function(){ autosave(document); });
+safe("gợi ý", function(){ initHints(document); });
+var start = 0, h = location.hash.replace("#","");
+PAGES.forEach(function(p, i){ if (p.id === h) start = i; });
+if (!h){ var c = parseInt(get("_cur", 0), 10); if (c >= 0 && c < PAGES.length) start = c; }
+go(start, {noFocus:true});
+
 })();
 </script>
-</body></html>
+</body>
+</html>
